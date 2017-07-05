@@ -16,7 +16,7 @@ For the basic use.
 How to use all capabilities of this project.
 
 * [[Add support for a FHEM module]]
-* [[Deploy on a application server]]
+* [[Deploy on an application server]]
 
 # Development
 
