@@ -24,12 +24,13 @@ This is the creazy shit we conceived.
 
 * [[How it (actually) works]]
 
-## Improve / ToDos
+## ToDos and planned improvements
 
 It's just a prototype, there's still much to do!
 
-* [[Json-Schema validation]]
-* [[Testing of mapping layer]]
+* [[Known issues]]
+* [[Json-Schema validation for FHEM module descriptions]]
+* [[Testing of the mapping layer]]
 
 ## Enhance functionality
 
