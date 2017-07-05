@@ -20,7 +20,7 @@ How to use all capabilities of this project.
 
 # Development
 
-This is the creazy shit we have conceived.
+This is the creazy shit we conceived.
 
 * [[How it (actually) works]]
 
