@@ -35,7 +35,7 @@ It's just a prototype, there's still much to do!
 
 This describes the workflow for adding new functionality to the application.
 
-1. [[Add new function]] (Swagger => Mapping => Json => Json-Schema)
+1. [[Add new function]]
 1. [[Add new mapping mode]]
 1. [[Extend module descriptions]]
 1. ([[Adapt Json-Schema]])
