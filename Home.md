@@ -2,7 +2,8 @@ Welcome to the conex.io wiki!
 
 Here we will provide the information to set up your installation as well as guidelines to refine this project.
 
-# Basic
+# Usage
+## Basic
 
 For the basic use.
 
@@ -11,7 +12,7 @@ For the basic use.
 * [[How to get started]] (configure setup for your FHEM installation)
 * [[FAQ]]
 
-# Advanced
+## Advanced
 
 How to use all capabilities of this project.
 
