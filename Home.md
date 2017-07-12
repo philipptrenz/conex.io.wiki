@@ -1,6 +1,7 @@
 **NOTE: UNDER CONSTRUCTION!**
 
 Willkommen im conex.io Wiki!
+
 Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur Weiterentwicklung des Projekts zur Verfügung gestellt.
 
 **Unfortunately there's no English version of this documentation (yet), sorry!**
@@ -9,16 +10,15 @@ Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur
 
 In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Verwendung des Projekts zu finden.
 
-## Basic
-
 * Wie diese Software funktioniert
 * So wird die Software installiert
-* Erste Schritte
-
-## Advanced
-
 * Unterstützung für ein neues FHEM-Modul hinzufügen
 * Deployment auf einem Application Server
+
+# Für API-Nutzer
+
+* Funktionsprinzip der API
+* Beispiele
 
 # Für Developer
 
