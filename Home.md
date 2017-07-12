@@ -1,4 +1,4 @@
-**UNDER CONSTRUCTION**
+**NOTE: UNDER CONSTRUCTION**
 
 Willkommen im conex.io Wiki!
 Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur Weiterentwicklung des Projekts zur Verfügung gestellt.
