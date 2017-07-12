@@ -1,3 +1,5 @@
+**UNDER CONSTRUCTION**
+
 Willkommen im conex.io Wiki!
 Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur Weiterentwicklung des Projekts zur Verfügung gestellt.
 
@@ -17,6 +19,8 @@ In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Verwendung des
 * Deployment auf einem Application Server
 
 # Für Developer
+
+In diesem Abschnitt wird das grundlegende Wissen zur Erweiterung, Verbesserung und Wartung des Projekts vermittelt. Zudem wird auf geplante Erweiterungen hingewiesen.
 
 * Zur Softwarearchitektur
 
