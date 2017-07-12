@@ -1,34 +1,34 @@
 # JSON Schema Validierung für Modul Descriptions
 
-## ## Einleitung
+## Einleitung
 * Wozu wird es verwendet
 * Was es ist
 
-## ## JSON
+## JSON
 
-### ### Definition
+### Definition
 
-### ### Warum JSON?
+### Warum JSON?
 
-### ### Syntax
+### Syntax
 
-### ### Struktur
+### Struktur
 
-### ### Mapping Modes
+### Mapping Modes
 
-### ### Modularer Ansatz
+### Modularer Ansatz
 
-### ### Verwendungszweck
+### Verwendungszweck
 
-### ### Erweiterung
+### Erweiterung
 
-## ## JSON Schema
+## JSON Schema
 
-### ### Definition
+### Definition
 
-### ### Verwendungszweck
+### Verwendungszweck
 
-### ### Workflow
+### Workflow
 
-### ### Probleme
+### Probleme
 
