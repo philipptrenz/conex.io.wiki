@@ -6,9 +6,9 @@ Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur
 
 **Unfortunately there's no English version of this documentation (yet), sorry!**
 
-# Für Nutzer
+# Für FHEM-Nutzer
 
-In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Verwendung des Projekts zu finden.
+In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration des Projektes dokumentiert.
 
 * Wie diese Software funktioniert
 * So wird die Software installiert
@@ -17,14 +17,16 @@ In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Verwendung des
 
 # Für API-Nutzer
 
+Dieses Kapitel richtet sich an Entwickler, welche die Funktionalität der API in ihrer Software verwenden wollen, um darüber in FHEM eingerichtete Geräte zu steuern
+
 * Funktionsprinzip der API
 * Beispiele
 
 # Für Developer
 
-In diesem Abschnitt wird das grundlegende Wissen zur Erweiterung, Verbesserung und Wartung des Projekts vermittelt. Zudem wird auf geplante Erweiterungen hingewiesen.
+In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung des Projekts für Entwickler vermittelt. Zudem wird auf geplante Erweiterungen hingewiesen.
 
-* Zur Softwarearchitektur
+* Die Softwarearchitektur
 
 ## ToDos und geplante Verbesserungen
 
