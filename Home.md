@@ -44,7 +44,7 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 ## Erweiterung der Funktionalität
 
-1. [[Hinzufügen einer neuern Funktion zur API]]
+1. [[Hinzufügen einer neuen Funktion zur API]]
 1. [[Hinzufügen eines neuen Mapping-Modes]]
 1. [[Erweitern der Module Descriptions]]
 1. [[Anpassen der Json-Schema Beschreibung]]
