@@ -83,94 +83,94 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 ```json
 "functions": 
-	{
-		"get": 
-		[
-			{
-				"function_id": "onoff",
-				"class_name": "io.swagger.model.OnOff",
-				"requirements": 
-				[
-					{
-						"mode": "contains_all",
-						"key_path": "PossibleSets",
-						"attributes": 
-						[
-							"on",
-							"off"
-						],
-						"delimiters": " "
-					}
-				],
-				"properties": 
-				[
-					{
-						"value_name": "isOn",
-						"value_type": "boolean",
-						"default": false,
-						"key_path": "Readings/state/Value",
-						"cases": 
-						[
-							{
-								"extract_mode": "direct",
-								"value": true,
-								"regex": 
-								[
-									"on",
-									"dim([0-9]{1,2}|100)%"
-								]
-							},
-							{
-								"extract_mode": "direct",
-								"value": false,
-								"regex": 
-								[
-									"off"
-								]
-							}
-						]
-					},
-					{
-						"value_name": "timestamp",
-						"value_type": "date-time",
-						"key_path": "Readings/state/Time",
-						"format": "yyyy-MM-dd HH:mm:ss"
-					}
-				]
-			},
-			...
-		],
-		"set": 
-		[
-			{
-				"function_id": "onoff",
-				"class_name": "io.swagger.model.OnOff",
-				"properties": 
-				[
-					{
-						"value_name": "isOn",
-						"value_type": "boolean",
-						"command_type": "set",
-						"reading": "",
-						"cases": 
-						[
-							{
-								"inject_mode": "direct",
-								"value": true,
-								"parameter": "on"
-							},
-							{
-								"inject_mode": "direct",
-								"value": false,
-								"parameter": "off"
-							}
-						]
-					}
-				]
-			},
-			...
-		]
-	}
+{
+	"get": 
+	[
+		{
+			"function_id": "onoff",
+			"class_name": "io.swagger.model.OnOff",
+			"requirements": 
+			[
+				{
+					"mode": "contains_all",
+					"key_path": "PossibleSets",
+					"attributes": 
+					[
+						"on",
+						"off"
+					],
+					"delimiters": " "
+				}
+			],
+			"properties": 
+			[
+				{
+					"value_name": "isOn",
+					"value_type": "boolean",
+					"default": false,
+					"key_path": "Readings/state/Value",
+					"cases": 
+					[
+						{
+							"extract_mode": "direct",
+							"value": true,
+							"regex": 
+							[
+								"on",
+								"dim([0-9]{1,2}|100)%"
+							]
+						},
+						{
+							"extract_mode": "direct",
+							"value": false,
+							"regex": 
+							[
+								"off"
+							]
+						}
+					]
+				},
+				{
+					"value_name": "timestamp",
+					"value_type": "date-time",
+					"key_path": "Readings/state/Time",
+					"format": "yyyy-MM-dd HH:mm:ss"
+				}
+			]
+		},
+		...
+	],
+	"set": 
+	[
+		{
+			"function_id": "onoff",
+			"class_name": "io.swagger.model.OnOff",
+			"properties": 
+			[
+				{
+					"value_name": "isOn",
+					"value_type": "boolean",
+					"command_type": "set",
+					"reading": "",
+					"cases": 
+					[
+						{
+							"inject_mode": "direct",
+							"value": true,
+							"parameter": "on"
+						},
+						{
+							"inject_mode": "direct",
+							"value": false,
+							"parameter": "off"
+						}
+					]
+				}
+			]
+		},
+		...
+	]
+}
 ```
 
 ### Mapping Modes
