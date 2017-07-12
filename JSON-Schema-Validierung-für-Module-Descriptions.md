@@ -4,12 +4,6 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 ## JSON
 
-### Definition
-
-### Warum JSON?
-
-### Syntax
-
 ### Struktur
 
 ### Mapping Modes
