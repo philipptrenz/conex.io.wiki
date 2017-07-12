@@ -21,7 +21,7 @@ How to use all capabilities of this project.
 
 # Development
 
-This is the creazy shit we conceived.
+This is the crazy shit we conceived.
 
 * [[How it (actually) works]]
 
@@ -35,7 +35,7 @@ It's just a prototype, there's still much to do!
 
 ## Enhance functionality
 
-This describes the workflow for adding new functionality to the application.
+This describes the workflow for adding new functionality to the api.
 
 1. [[Add new function]]
 1. [[Add new mapping mode]]
