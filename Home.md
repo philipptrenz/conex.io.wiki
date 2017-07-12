@@ -29,7 +29,7 @@ In diesem Abschnitt wird das grundlegende Wissen zur Erweiterung, Verbesserung u
 ## ToDos und geplante Verbesserungen
 
 * Known issues
-* Json-Schema Validierung für Modul Descriptions
+* [[Json-Schema Validierung für Modul Descriptions]]
 * Testen des Mapping-Layer
 
 ## Erweiterung der Funktionalität
