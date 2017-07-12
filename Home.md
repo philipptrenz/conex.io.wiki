@@ -36,3 +36,5 @@ In diesem Abschnitt wird das grundlegende Wissen zur Erweiterung, Verbesserung u
 1. Hinzufügen eines neuen Mapping-Modes
 1. Erweitern der Modul Descriptions
 1. Anpassen der Json-Schema Beschreibung
+
+## Glossar
