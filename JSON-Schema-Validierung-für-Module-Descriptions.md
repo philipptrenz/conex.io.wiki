@@ -6,6 +6,288 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 ### Struktur
 
+Bsp.: FS20
+`
+{
+	"information": 
+	{
+		"filename": "fs20.json",
+		"description": "Mapping instructions for the FHEM module 'FS20'",
+		"author": "Philipp Trenz, Benjamin Brausse",
+		"last_edited": "2017-04-10"
+	},
+	"device_id": 
+	{
+		"key_path": "Name"
+	},
+	"type_id": 
+	{
+		"key_path": "Internals/TYPE"
+	},
+	"rooms": 
+	{
+		"key_path": "Attributes/room",
+		"delimiters": ","
+	},
+	"groups": 
+	{
+		"key_path": "Attributes/group",
+		"delimiters": ","
+	},
+	"functions": 
+	{
+		"get": 
+		[
+			{
+				"function_id": "onoff",
+				"class_name": "io.swagger.model.OnOff",
+				"requirements": 
+				[
+					{
+						"mode": "contains_all",
+						"key_path": "PossibleSets",
+						"attributes": 
+						[
+							"on",
+							"off"
+						],
+						"delimiters": " "
+					}
+				],
+				"properties": 
+				[
+					{
+						"value_name": "isOn",
+						"value_type": "boolean",
+						"default": false,
+						"key_path": "Readings/state/Value",
+						"cases": 
+						[
+							{
+								"extract_mode": "direct",
+								"value": true,
+								"regex": 
+								[
+									"on",
+									"dim([0-9]{1,2}|100)%"
+								]
+							},
+							{
+								"extract_mode": "direct",
+								"value": false,
+								"regex": 
+								[
+									"off"
+								]
+							}
+						]
+					},
+					{
+						"value_name": "timestamp",
+						"value_type": "date-time",
+						"key_path": "Readings/state/Time",
+						"format": "yyyy-MM-dd HH:mm:ss"
+					}
+				]
+			},
+			{
+				"function_id": "dimmer",
+				"class_name": "io.swagger.model.Dimmer",
+				"requirements": 
+				[
+					{
+						"mode": "contains_all",
+						"key_path": "PossibleSets",
+						"attributes": 
+						[
+							"on",
+							"off",
+							"dim([0-9]{1,2}|100)%"
+						],
+						"delimiters": " "
+					}
+				],
+				"properties": 
+				[
+					{
+						"value_name": "value",
+						"value_type": "integer",
+						"default": 0,
+						"key_path": "Readings/state/Value",
+						"cases": 
+						[
+							{
+								"extract_mode": "range",
+								"minimum": 0,
+								"maximum": 100,
+								"regex": "dim([0-9]{1,2}|100)%"
+							},
+							{
+								"extract_mode": "constraint",
+								"constraint": "min",
+								"regex": 
+								[
+									"off"
+								]
+							},
+							{
+								"extract_mode": "constraint",
+								"constraint": "max",
+								"regex": 
+								[
+									"on"
+								]
+							}
+						]
+					},
+					{
+						"value_name": "timestamp",
+						"value_type": "date-time",
+						"key_path": "Readings/state/Time",
+						"format": "yyyy-MM-dd HH:mm:ss"
+					}
+				]
+			}
+		],
+		"set": 
+		[
+			{
+				"function_id": "onoff",
+				"class_name": "io.swagger.model.OnOff",
+				"properties": 
+				[
+					{
+						"value_name": "isOn",
+						"value_type": "boolean",
+						"command_type": "set",
+						"reading": "",
+						"cases": 
+						[
+							{
+								"inject_mode": "direct",
+								"value": true,
+								"parameter": "on"
+							},
+							{
+								"inject_mode": "direct",
+								"value": false,
+								"parameter": "off"
+							}
+						]
+					}
+				]
+			},
+			{
+				"function_id": "dimmer",
+				"class_name": "io.swagger.model.Dimmer",
+				"properties": 
+				[
+					{
+						"value_name": "value",
+						"value_type": "integer",
+						"command_type": "set",
+						"reading": "",
+						"cases": 
+						[
+							{
+								"inject_mode": "from_to",
+								"minimum": 0,
+								"maximum": 100,
+								"mapping": 
+								[
+									{
+										"from": 0,
+										"to": 0,
+										"parameter": "off"
+									},
+									{
+										"from": 1,
+										"to": 6,
+										"parameter": "dim06%"
+									},
+									{
+										"from": 7,
+										"to": 12,
+										"parameter": "dim12%"
+									},
+									{
+										"from": 13,
+										"to": 18,
+										"parameter": "dim18%"
+									},
+									{
+										"from": 19,
+										"to": 25,
+										"parameter": "dim25%"
+									},
+									{
+										"from": 26,
+										"to": 31,
+										"parameter": "dim31%"
+									},
+									{
+										"from": 32,
+										"to": 43,
+										"parameter": "dim43%"
+									},
+									{
+										"from": 44,
+										"to": 50,
+										"parameter": "dim50%"
+									},
+									{
+										"from": 51,
+										"to": 56,
+										"parameter": "dim56%"
+									},
+									{
+										"from": 57,
+										"to": 62,
+										"parameter": "dim62%"
+									},
+									{
+										"from": 63,
+										"to": 68,
+										"parameter": "dim68%"
+									},
+									{
+										"from": 69,
+										"to": 75,
+										"parameter": "dim75%"
+									},
+									{
+										"from": 76,
+										"to": 81,
+										"parameter": "dim81%"
+									},
+									{
+										"from": 82,
+										"to": 87,
+										"parameter": "dim87%"
+									},
+									{
+										"from": 88,
+										"to": 93,
+										"parameter": "dim93%"
+									},
+									{
+										"from": 94,
+										"to": 100,
+										"parameter": "dim100%"
+									}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+
+`
+
+
 ### Mapping Modes
 
 ### Modularer Ansatz
