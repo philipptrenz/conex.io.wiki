@@ -1,43 +1,34 @@
-Welcome to the conex.io wiki!
+Willkommen im conex.io Wiki!
+Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur Weiterentwicklung des Projekts zur Verfügung gestellt.
 
-Here we will provide the information to set up your installation as well as guidelines to refine this project.
+#Für Nutzer
 
-# Usage
-## Basic
+In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Verwendung des Projekts zu finden.
 
-For the basic use.
+##Basic
 
-* [[How it works]] (overview)
-* [[How to install]] (installation guide)
-* [[How to get started]] (configure setup for your FHEM installation)
-* [[FAQ]]
+•	Wie diese Software funktioniert
+•	So wird die Software installiert
+•	Erste Schritte
 
-## Advanced
+##Advanced
 
-How to use all capabilities of this project.
+•	Unterstützung für ein neues FHEM-Modul hinzufügen
+•	Deployment auf einem Application Server
 
-* [[Add support for a FHEM module]]
-* [[Deploy on an application server]]
+#Für Developer
 
-# Development
+•	Zur Softwarearchitektur
 
-This is the crazy shit we conceived.
+##ToDos und geplante Verbesserungen
 
-* [[How it (actually) works]]
+•	Known issues
+•	Json-Schema Validierung für Modul Descriptions
+•	Testen des Mapping-Layer
 
-## ToDos and planned improvements
+##Erweiterung der Funktionalität
 
-It's just a prototype, there's still much to do!
-
-* [[Known issues]]
-* [[Json-Schema validation for FHEM module descriptions]]
-* [[Testing of the mapping layer]]
-
-## Enhance functionality
-
-This describes the workflow for adding new functionality to the api.
-
-1. [[Add new function]]
-1. [[Add new mapping mode]]
-1. [[Extend module descriptions]]
-1. ([[Adapt Json-Schema]])
+1.	Hinzufügen neuer Funktion zur API
+2.	Hinzufügen eines neuen Mapping-Modes
+3.	Erweitern der Modul Descriptions
+4.	Anpassen der Json-Schema Beschreibung
