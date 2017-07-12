@@ -1,34 +1,34 @@
 Willkommen im conex.io Wiki!
 Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur Weiterentwicklung des Projekts zur Verfügung gestellt.
 
-#Für Nutzer
+# Für Nutzer
 
 In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Verwendung des Projekts zu finden.
 
-##Basic
+## Basic
 
-•	Wie diese Software funktioniert
-•	So wird die Software installiert
-•	Erste Schritte
+* Wie diese Software funktioniert
+* So wird die Software installiert
+* Erste Schritte
 
-##Advanced
+## Advanced
 
-•	Unterstützung für ein neues FHEM-Modul hinzufügen
-•	Deployment auf einem Application Server
+* Unterstützung für ein neues FHEM-Modul hinzufügen
+* Deployment auf einem Application Server
 
-#Für Developer
+# Für Developer
 
-•	Zur Softwarearchitektur
+* Zur Softwarearchitektur
 
-##ToDos und geplante Verbesserungen
+## ToDos und geplante Verbesserungen
 
-•	Known issues
-•	Json-Schema Validierung für Modul Descriptions
-•	Testen des Mapping-Layer
+* Known issues
+* Json-Schema Validierung für Modul Descriptions
+* Testen des Mapping-Layer
 
-##Erweiterung der Funktionalität
+## Erweiterung der Funktionalität
 
-1.	Hinzufügen neuer Funktion zur API
-2.	Hinzufügen eines neuen Mapping-Modes
-3.	Erweitern der Modul Descriptions
-4.	Anpassen der Json-Schema Beschreibung
+1. Hinzufügen neuer Funktion zur API
+1. Hinzufügen eines neuen Mapping-Modes
+1. Erweitern der Modul Descriptions
+1. Anpassen der Json-Schema Beschreibung
