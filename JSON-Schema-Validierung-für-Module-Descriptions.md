@@ -175,6 +175,10 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 ### Mapping Modes
 
+#### one_of
+
+#### contains_all
+
 ### Modularer Ansatz
 
 ### Verwendungszweck
