@@ -22,7 +22,6 @@ Dieses Kapitel richtet sich an Entwickler, welche die Funktionalität der API in
 * Funktionsprinzip der API
 * Testen mit der Swagger UI
 * Generierung von Client-Code
-* Beispiele
 
 # Für Developer
 
