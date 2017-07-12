@@ -20,6 +20,8 @@ In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration 
 Dieses Kapitel richtet sich an Entwickler, welche die Funktionalität der API in ihrer Software verwenden wollen, um darüber in FHEM eingerichtete Geräte zu steuern
 
 * Funktionsprinzip der API
+* Testen mit der Swagger UI
+* Generierung von Client-Code
 * Beispiele
 
 # Für Developer
