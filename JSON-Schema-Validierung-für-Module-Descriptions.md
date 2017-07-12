@@ -11,28 +11,23 @@ Bsp.: FS20
 {
 	"information": 
 	{
-		"filename": "fs20.json",
-		"description": "Mapping instructions for the FHEM module 'FS20'",
-		"author": "Philipp Trenz, Benjamin Brausse",
-		"last_edited": "2017-04-10"
+		...
 	},
 	"device_id": 
 	{
-		"key_path": "Name"
+		...
 	},
 	"type_id": 
 	{
-		"key_path": "Internals/TYPE"
+		...
 	},
 	"rooms": 
 	{
-		"key_path": "Attributes/room",
-		"delimiters": ","
+		...
 	},
 	"groups": 
 	{
-		"key_path": "Attributes/group",
-		"delimiters": ","
+		...
 	},
 	"functions": 
 	{
