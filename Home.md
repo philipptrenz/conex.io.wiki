@@ -1,10 +1,10 @@
-**NOTE: UNDER CONSTRUCTION!**
-
 Willkommen im conex.io Wiki!
 
 Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur Weiterentwicklung des Projekts zur Verfügung gestellt.
 
 **Unfortunately there's no English version of this documentation (yet), sorry!**
+
+**NOTE: UNDER CONSTRUCTION!**
 
 # Für FHEM-Nutzer
 
