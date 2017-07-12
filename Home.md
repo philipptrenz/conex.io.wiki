@@ -38,7 +38,7 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 [[Known issues]]
 
-[[Json-Schema Validierung für Modul Descriptions]]
+[[Json-Schema Validierung für Module Descriptions]]
 
 [[Testen des Mapping-Layer]]
 
