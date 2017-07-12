@@ -7,7 +7,7 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 ### Struktur
 
 Bsp.: FS20
-`
+```json
 {
 	"information": 
 	{
@@ -284,7 +284,7 @@ Bsp.: FS20
 		]
 	}
 }
-`
+```
 
 
 ### Mapping Modes
