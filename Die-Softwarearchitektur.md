@@ -14,19 +14,19 @@ Funktion des API-Layers:
 * Liefert Werte des Smart Home Automation Server an eine anfragende Applikation
 * Nimmt Befehle zur Statusänderung für Geräte entgegen
 
-Um die an einen Hausautomatisierungsserver angebundenen Geräte steuern und dessen Daten auslesen zu können, verfügt das Produkt über eine Webschnittstelle (engl. Application Programming Interface, kurz: API).
+Um die an einen Hausautomatisierungsserver angebundenen Geräte steuern und dessen Daten auslesen zu können, verfügt conex.io über eine Webschnittstelle (engl. Application Programming Interface, kurz: API).
 
-Der API liegt das Programmierparadigma REST (engl. Representational State Transfer) in der Ausprägung „RESTlike zu Grunde. Dies bedeutet, dass nicht alle Anforderungen an ein vollständiges REST-Design erfüllt werden müssen. Zur Kommunikation mit der API wird das Datenformat JSON (engl. JavaScript Object Notation) verwendet.
+Der API liegt das Programmierparadigma REST (engl. Representational State Transfer) in der Ausprägung "RESTlike" zu Grunde. Dies bedeutet, dass nicht alle Anforderungen an ein vollständiges REST-Design erfüllt werden müssen. Zur Kommunikation mit der API wird das Datenformat JSON (engl. JavaScript Object Notation) verwendet.
 
-Für Design, Implementierung, Dokumentation und Tests der Schnittstelle werden unter anderem folgende Frameworks verwendet:
+Für Design, Implementierung, Dokumentation und Tests der Schnittstelle wurden unter anderem folgende Frameworks verwendet:
 
-* „Swagger“ bietet neben einem Beschreibungsformat für REST-Schnittstellen zahlreiche Werkzeuge um das Entwickeln von APIs zu vereinfachen
-* „Spring“ ist ein Java-Framework zur Implementierung von REST-Schnittstellen
-* „JUnit“ dient zum Testen der API-Controller und des Mapping-Layers
+* _Swagger_ bietet neben einem Beschreibungsformat für REST-Schnittstellen zahlreiche Werkzeuge um das Entwickeln von APIs zu vereinfachen
+* _Spring_ ist ein Java-Framework zur Implementierung von REST-Schnittstellen
+* _JUnit_ dient zum Testen der API-Controller und des Mapping-Layers
   
-Das Design der API wird in dem Werkzeug „Swagger Editor“ de niert. Mit der Beschreibungssprache „YAML“ wird der Aufbau der Schnittstelle, deren Endpunkte und die akzeptierten JSON-Objekte modelliert.
+Das Design der API werden in dem Werkzeug _Swagger Editor_ definiert. Mit der Beschreibungssprache _YAML_ werden der Aufbau der Schnittstelle, deren Endpunkte und die akzeptierten JSON-Objekte modelliert.
 
-Folgende Endpunkte werden defniert:
+Folgende Endpunkte wurden definiert:
 
 * POST /devices
 * PATCH /devices
@@ -34,9 +34,9 @@ Folgende Endpunkte werden defniert:
 * POST /groups
 * POST /functions
 
-Hierbei wird von der gängigen Methode bei REST-Schnittstellen, Ressourcen über die URL anzusprechen, abgewichen. Die anzusprechenden „Smart Home“-Geräte werden über ein Filter-Objekt spezi ziert. Dabei ist das Ansprechen einer quali zierten Liste von Geräten über deren Geräte-IDs ebenso wie die Zuordnung über Raum-, Gruppen- oder Funktions-IDs möglich. So können nicht nur einzelne Geräte, sondern ebenfalls Gruppen von Geräten exakt benannt werden. Das Filter-Objekt wird im Request Body der Anfrage übermittelt. Da das HTTP-Verb „GET“ so spezi ziert ist, dass Parameter in der URL übergeben werden, wird zur Vermeidung von Kompatibilitätsproblemen mit Client-Bibliotheken für GET-Anfragen das HTTP-Verb „POST“ gewählt.
+Hierbei wird von der gängigen Methode bei REST-Schnittstellen, Ressourcen über die URL anzusprechen, abgewichen. Die anzusprechenden „Smart Home“-Geräte werden über ein Filter-Objekt spezifiziert. Dabei ist das Ansprechen einer qualifizierten Liste von Geräten über deren Geräte-IDs ebenso wie die Zuordnung über Raum-, Gruppen- oder Funktions-IDs möglich. So können nicht nur einzelne Geräte, sondern ebenfalls Gruppen von Geräten exakt benannt werden. Das Filter-Objekt wird im Request Body der Anfrage übermittelt. Da das HTTP-Verb _GET_ so spezifiziert ist, dass Parameter ausschließlich in der URL übergeben werden müssen, wird zur Vermeidung von Kompatibilitätsproblemen mit Client-Bibliotheken für GET-Anfragen das HTTP-Verb _POST_ gewählt.
 
-Neben den API-Endpunkten werden mit dem Swagger Editor ebenfalls die gültigen JSON-Objekte zur Kommunikation mit der Schnittstelle und zur Rückgabe von Daten in der Beschreibungssprache YAML de niert. Im Besonderen werden die so genannten „Device Function Descriptions“ (engl. Gerätefunktionsbeschreibungen) festgelegt. Für diese werden mit dem Werkzeug „Swagger Codegen“ aus der YAML-Beschreibung Java-Klassen-Dateien erzeugt.
+Neben den API-Endpunkten werden mit dem Swagger Editor ebenfalls die gültigen JSON-Objekte zur Kommunikation mit der Schnittstelle und zur Rückgabe von Daten in der Beschreibungssprache YAML definiert. Im Besonderen werden die so genannten _Device Function Descriptions_ (engl. Gerätefunktionsbeschreibungen) festgelegt. Für diese werden mit dem Werkzeug _Swagger Codegen_ aus der YAML-Beschreibung Java-Klassen-Dateien erzeugt.
 
 „Smart Home“-Geräte de nieren sich neben einer Geräte-ID und der Zuordnung zu Räumen und Gruppen über die Funktionalität. Die in YAML de nierten Device Function Desciptions beschreiben allgemein Funktionsteile, welche Geräte unterstützen können. So ist zum Beispiel die Funktion des Ein- und Ausschaltens, die Wahl eines Wertes in einem gewissen Bereich oder eine Farbauswahl jeweils eine de nierte Funktion. Durch die Zuordnung der standardisierten Funktionen zu einem Gerät ergibt sich dessen Funktionsvielfalt. Kann zum Beispiel eine Lampe sowohl ein- und ausgeschalten wie auch gedimmt werden, werden ihr vom nachfolgend erläuterten Mapping-Layer die beiden Funktionen zugeordnet. So können Geräte mit ähnlichen Funktionalitäten verschiedener Hersteller oder Hausautomatisierungssysteme auf gleiche Weise über den API-Layer angesprochen werden.
 Die genaue De nition der Datenobjekte ist im Anhang C zu entnehmen.
