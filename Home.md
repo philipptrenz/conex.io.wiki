@@ -34,8 +34,6 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 [[Die Softwarearchitektur]]
 
-## ToDos und geplante Verbesserungen
-
 [[Known issues]]
 
 [[Json-Schema Validierung für Module Descriptions]]
