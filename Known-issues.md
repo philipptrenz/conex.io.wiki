@@ -1,0 +1,1 @@
+* Geht Websocket-Verbindung zwischen FHEM und conex.io verloren, erreichen conex.io keine Geräte-Updates von FHEM mehr. Hier sollte bei fehlschlagender Verbindung ein Neuverbinden versucht werden
