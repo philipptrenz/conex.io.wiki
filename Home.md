@@ -40,8 +40,6 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 [[Json-Schema Validierung für Module Descriptions]]
 
-[[Testen des Mapping-Layer]]
-
 ## Erweiterung der Funktionalität
 
 1. [[Hinzufügen einer neuen Funktion zur API]]
