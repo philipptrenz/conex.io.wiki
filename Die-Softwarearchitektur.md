@@ -53,7 +53,7 @@ Funktion des Mapping-Layers:
 
 Da es keine einheitliche Abbildung von „Smart Home“-Geräten in Hausautomatisierungsservern gibt, müssen die Werte eines Servers beim Einlesen in conex.io abstrahiert und in eine einheitliche Konvention gebracht werden. Dafür kommt ein Mechanismus zum Einsatz, welcher das Einlesen von Gerätewerten aus FHEM ermöglicht wie auch das Absetzen von Steuerungsbefehlen an FHEM. Diese Aufgabe übernimmt der Mapping-Layer.
 
-Der verwendete Mechanismus liest alle Gerätedaten mit dem FHEM-Befehl „jsonlist2“ aus dem Server aus. Die enthaltenen Daten werden anhand der so genannten _Module Descriptions_ interpretiert, da FHEM selbst keine einheitliche Form für Geräteabbildungen enthält und diese sich je nach Anbindungsmodul in FHEM unterscheiden.
+Der verwendete Mechanismus liest alle Gerätedaten mit dem FHEM-Befehl _jsonlist2_ aus dem Server aus. Die enthaltenen Daten werden anhand der so genannten _Module Descriptions_ interpretiert, da FHEM selbst keine einheitliche Form für Geräteabbildungen enthält und diese sich je nach Anbindungsmodul in FHEM unterscheiden.
 Die Module Descriptions sind für jedes FHEM-Modul definierte JSON-Dateien, welche Interpretationsvorschriften für die von FHEM gelieferten Werte enthalten. Somit können die Werte geparst und in den conex.io-eigenen Wertebereich konvertiert werden. Dabei  findet eine Zuordnung zu den in YAML definierten Device Function Descriptions statt.
 
 Dieser Mechanismus wird spezifisch für die FHEM-eigene Geräterepräsentation und deren Werteausgabe im Datenformat JSON definiert und durch editierbare JSON-Dateien für Mapping-Anweisungen konfigurierbar ausgestaltet.
