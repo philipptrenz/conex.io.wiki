@@ -4,6 +4,8 @@ Hierbei handelt es sich um einen zweischichtigen Aufbau. Der Mapping-Layer über
 
 Eine anfangs geplante dritte Systemebene, ein Datenbank-Layer zur Zwischenspeicherung von Gerätewerten zur Entlastung der FHEM-Installation, wurde verworfen, da mit der in FHEM-Version 5.8 implementierten longpoll-Option _websocket_ ein effizienter und ressourcenschonender Mechanismus zur Kommunikation mit FHEM zur Verfügung steht.
 
+Da das Systemdesign FHEM-unabhängig für Hausautomatisierungsserver entworfen wurde, wird FHEM nachfolgend auch als Smart Home Automation Server (kurz: SHAS) bezeichnet.
+
 # API-Layer
 
 Funktion des API-Layers:
