@@ -53,6 +53,8 @@ fhem.password=
 
 # Starten von conex.io
 
-Mit dem Befehl `mvn spring-boot:run` wird der Quellcode kompiliert und das Projekt gestartet.
+Mit folgendem Befehl `mvn spring-boot:run` wird der Quellcode kompiliert und das Projekt gestartet:
+
+```mvn spring-boot:run```
 
 Alternativ kann ein JAR-File generiert werden. Hierfür wird der Befehl `mvn package` ausgeführt. Die generierte JAR-Datei wird im Ordner `target` des Projektverzeichnisses abgelegt und kann nach Wechseln in den Ordner mit dem Befehl `java -jar target/conex.io-*.jar` ausgeführt werden.
