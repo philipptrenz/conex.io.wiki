@@ -1,4 +1,8 @@
-Im Nachfolgenden wird die System-Architektur eräutert.
+Im Nachfolgenden wird die System-Architektur der conex.io-Applikation erläutert. 
+
+Hierbei handelt es sich um einen zweischichtigen Aufbau. Der Mapping-Layer übernimmt die Kommunikation mit FHEM und die Abstraktion der Geräte anhand ihrer Funktionalität, der API-Layer bildet die abstrahierten Geräte an einer RESTlike-API ab.
+
+Eine anfangs geplante dritte Systemebene, ein Datenbank-Layer zur Zwischenspeicherung von Gerätewerten zur Entlastung der FHEM-Installation, wurde verworfen, da mit der in FHEM-Version 5.8 implementierten longpoll-Option _websocket_ ein effizienter und ressourcenschonender Mechanismus zur Kommunikation mit FHEM zur Verfügung steht.
 
 # API-Layer
 
