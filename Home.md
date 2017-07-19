@@ -10,7 +10,7 @@ Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur
 
 (Todo)
 
-# Für FHEM-Nutzer
+# Für Anwender (FHEM-Nutzer)
 
 In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration des Projektes dokumentiert.
 
@@ -22,7 +22,7 @@ In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration 
 
 [[Deployment auf einem Application Server]]
 
-# Für API-Nutzer
+# Für Applikations-Entwickler (API-Nutzer)
 
 Dieses Kapitel richtet sich an Entwickler, welche die Funktionalität der API in ihrer Software verwenden wollen, um darüber in FHEM eingerichtete Geräte zu steuern
 
@@ -32,7 +32,7 @@ Dieses Kapitel richtet sich an Entwickler, welche die Funktionalität der API in
 
 [[Generierung von Client-Code]]
 
-# Für Developer
+# Für (potentielle) Developer
 
 In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung des Projekts für Entwickler vermittelt. Zudem wird auf geplante Erweiterungen hingewiesen.
 
