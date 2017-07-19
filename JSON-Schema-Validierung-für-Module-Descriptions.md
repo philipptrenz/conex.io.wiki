@@ -186,6 +186,19 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 #### contains_all
 
+```json
+{
+	"mode": "contains_all",
+	"key_path": "PossibleSets",
+	"attributes": 
+	[
+		"on",
+		"off"
+	],
+	"delimiters": " "
+}
+```
+
 ### Verwendungszweck
 
 ### Modularer Ansatz
