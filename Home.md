@@ -36,6 +36,8 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 [[Die Softwarearchitektur]]
 
+[[Das Projekt in einer IDE öffnen]]
+
 [[Known issues]]
 
 [[Json-Schema Validierung für Module Descriptions]]
