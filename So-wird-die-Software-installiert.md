@@ -59,4 +59,4 @@ Mit folgendem Befehl aus dem Projektverzeichnis wird der Quellcode kompiliert un
 mvn spring-boot:run
 ```
 
-Alternativ kann ein JAR-File generiert werden. Hierfür wird der Befehl `mvn package` ausgeführt. Die generierte JAR-Datei wird im Ordner `target` des Projektverzeichnisses abgelegt und kann nach Wechseln in den Ordner mit dem Befehl `java -jar target/conex.io-*.jar` ausgeführt werden.
+Alternativ kann ein JAR-File generiert werden. Hierfür wird der Befehl `mvn package` ausgeführt. Die generierte JAR-Datei wird im Ordner `target` des Projektverzeichnisses abgelegt und kann nach Wechseln in den Ordner mit dem Befehl `java -jar conex.io-*.jar` ausgeführt werden.
