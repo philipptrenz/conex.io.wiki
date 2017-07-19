@@ -4,7 +4,17 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 ## JSON
 
+Nachfolgend wird die aktuelle Struktur der JSON-Dateien erläutert, der herstellerspezifischen Modulbeschreibungen, um die Informationen aus der _jsonlist2_ zu extrahieren.
+
 ### Struktur
+
+Im folgenden Beispiel wird der Aufbau aller JSON-Dateien gezeigt. Es ist in folgende Bereiche aufgeteilt, um die Lesbarkeit und Bearbeitung zu vereinfachen:
+* information
+* device_id
+* type_id
+* rooms
+* groups
+* functions
 
 ```json
 {
@@ -36,6 +46,8 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 ```
 #### information
 
+In dem _information_ Abschnitt wird der Dateiname, die Beschreibung, der Author und das Datum der letzten vorgenommenen Änderungen abgespeichert.
+
 ```json
 {
 	"filename": "fs20.json",
@@ -46,6 +58,8 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 ```
 
 #### device_id
+
+In dem _key_path_ wird der Knoten aufgeführt für die _device_id_ des zu beschreibenden Geräts abgespeichert ist vermerkt:
 
 ```json
 {
