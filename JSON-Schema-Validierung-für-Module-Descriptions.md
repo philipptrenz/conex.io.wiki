@@ -184,8 +184,25 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 #### one_of
 
+Beispiel: huedevice.json
+```json
+{
+	"mode": "one_of",
+	"key_path": "Attributes/subType",
+	"attributes": 
+	[
+		"switch",
+		"dimmer",
+		"ctdimmer",
+		"colordimmer",
+		"extcolordimmer"
+	]
+}
+```
+
 #### contains_all
 
+Beispiel: fs20.json
 ```json
 {
 	"mode": "contains_all",
