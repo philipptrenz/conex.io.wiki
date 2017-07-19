@@ -184,7 +184,7 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 #### one_of
 
-Beispiel: huedevice.json
+Beispiel: **huedevice.json**
 ```json
 {
 	"mode": "one_of",
@@ -202,7 +202,7 @@ Beispiel: huedevice.json
 
 #### contains_all
 
-Beispiel: fs20.json
+Beispiel: **fs20.json**
 ```json
 {
 	"mode": "contains_all",
