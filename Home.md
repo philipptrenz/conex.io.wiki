@@ -20,8 +20,6 @@ In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration 
 
 [[Unterstützung für ein neues FHEM-Modul hinzufügen]]
 
-[[Deployment auf einem Application Server]]
-
 # Für Applikations-Entwickler (API-Nutzer)
 
 Dieses Kapitel richtet sich an Entwickler, welche die Funktionalität der API in ihrer Software verwenden wollen, um darüber in FHEM eingerichtete Geräte zu steuern
