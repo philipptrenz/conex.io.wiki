@@ -6,6 +6,10 @@ Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur
 
 **NOTE: UNDER CONSTRUCTION!**
 
+# Einleitung
+
+(Todo)
+
 # Für FHEM-Nutzer
 
 In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration des Projektes dokumentiert.
