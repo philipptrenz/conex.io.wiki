@@ -16,7 +16,7 @@ Folgende Software muss auf dem Zielsystem installiert sein:
 Die Applikation nutzt zur Anbindung an FHEM den _jsonlist2_-Befehl zum initialen Abruf aller Geräte und anschließend eine Instanz des FHEM-Moduls _FHEMWEB_ zum Empfang von Statusänderungen an Geräten. Der Übersicht wegen ist es sinnvoll, für die Verbindung zwischen FHEM und conex.io eine eigene _FHEMWEB_-Instanz anzulegen.
 
 Dies kann über die Eingabezeile einer bestehenden FHEMWEB-Instanz erreicht werden:
-* Navigiere auf das Webfrontend der FHEM-Installation (meist unter http://<ip-adresse>:8083/fhem)
+* Navigiere auf das Webfrontend der FHEM-Installation (meist unter http://\<ip-adresse\>:8083/fhem)
 * Wähle einen freien Netzwerkport, z.B. `8089`
 * Gebe folgenden Befehl in die Befehlszeile ein: `define conex.io FHEMWEB 8089`. Soll conex.io nicht auf dem gleichen Gerät ausgeführt werden, muss der Befehl wie folgt lauten: `define conex.io FHEMWEB 8089 global`
 * Damit FHEM alle Statusänderungen an conex.io schickt, muss das Attribut `longpoll` zu `websocket` geändert werden. Dies kann über die Einstellungsseite des FHEMWEB-Geräts erfolgen
