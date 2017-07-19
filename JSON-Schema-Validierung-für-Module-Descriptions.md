@@ -179,19 +179,39 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 #### contains_all
 
-### Modularer Ansatz
-
 ### Verwendungszweck
 
-### Erweiterung
+### Modularer Ansatz
+
+* Eine Modulbeschreibung pro Hersteller
+* Einfache Erweiterbarkeit
+
+### Erweiterbarkeit
 
 ## JSON Schema
 
 ### Definition
 
+* kontextfreie Grammatik
+
 ### Verwendungszweck
+
+* Validierung der Information, richtiges Dateiformat
+
+### Struktur
+
+* Beispiele
+* $ref
+* $id
+* Vererbung
+
 
 ### Workflow
 
+* Editor/Neue Datei
+* Programme/Werkzeuge
+
 ### Probleme
+
+* Allof/oneof
 
