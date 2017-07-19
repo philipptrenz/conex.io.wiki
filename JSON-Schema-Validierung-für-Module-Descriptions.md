@@ -173,6 +173,13 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 }
 ```
 
+#### Neue Struktur
+
+* Wieso? 
+* Warum? 
+* Neuer Ansatz erklärt
+* Beispiel
+
 ### Mapping Modes
 
 #### one_of
@@ -187,6 +194,8 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 * Einfache Erweiterbarkeit
 
 ### Erweiterbarkeit
+
+* Neue Module für neue Hersteller
 
 ## JSON Schema
 
@@ -205,7 +214,6 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 * $id
 * Vererbung
 
-
 ### Workflow
 
 * Editor/Neue Datei
@@ -213,5 +221,6 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 ### Probleme
 
+* Vererbung
 * Allof/oneof
 
