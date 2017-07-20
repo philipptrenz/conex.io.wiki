@@ -4,11 +4,11 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 ## JSON
 
-Nachfolgend wird die aktuelle Struktur der JSON-Dateien erläutert, der herstellerspezifischen Modulbeschreibungen, um die Informationen aus der _jsonlist2_ zu extrahieren.
+JSON wird zum Speichern von herstellerspezifischen Modulbeschreibungen verwendet in einer einfach lesbaren Form.
 
 ### Struktur
 
-Die Module sind in folgende Bereiche aufgeteilt:
+Jede Beschreibung ist wie folgt aufgebaut:
 * information
 * device_id
 * type_id
