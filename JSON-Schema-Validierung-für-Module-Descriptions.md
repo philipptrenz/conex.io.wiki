@@ -8,7 +8,7 @@ Nachfolgend wird die aktuelle Struktur der JSON-Dateien erläutert, der herstell
 
 ### Struktur
 
-Im folgenden Beispiel wird der Aufbau aller JSON-Dateien gezeigt. Es ist in folgende Bereiche aufgeteilt, um die Lesbarkeit und Bearbeitung zu vereinfachen:
+Die Module sind in folgende Bereiche aufgeteilt:
 * information
 * device_id
 * type_id
@@ -16,183 +16,16 @@ Im folgenden Beispiel wird der Aufbau aller JSON-Dateien gezeigt. Es ist in folg
 * groups
 * functions
 
-```json
-{
-	"information": 
-	{
-		...
-	},
-	"device_id": 
-	{
-		...
-	},
-	"type_id": 
-	{
-		...
-	},
-	"rooms": 
-	{
-		...
-	},
-	"groups": 
-	{
-		...
-	},
-	"functions": 
-	{
-		...
-	}
-}
-```
-#### information
+### Verwendungszweck
 
-In dem _information_ Abschnitt wird der Dateiname, die Beschreibung, der Author und das Datum der letzten vorgenommenen Änderungen abgespeichert.
+### Modularer Ansatz
 
-```json
-{
-	"filename": "fs20.json",
-	"description": "Mapping instructions for the FHEM module 'FS20'",
-	"author": "Philipp Trenz, Benjamin Brausse",
-	"last_edited": "2017-04-10"
-}
-```
+* Eine Modulbeschreibung pro Hersteller
+* Einfache Erweiterbarkeit
 
-#### device_id
+### Erweiterbarkeit
 
-In dem _key_path_ wird der Knoten aufgeführt für die _device_id_ des zu beschreibenden Geräts abgespeichert ist vermerkt:
-
-```json
-{
-	"key_path": "Name"
-}
-```
-
-#### type_id
-
-```json
-{
-	"key_path": "Internals/TYPE"
-}
-```
-
-#### rooms
-
-```json
-{
-	"key_path": "Attributes/room",
-	"delimiters": ","
-}
-```
-
-#### groups
-
-```json
-{
-	"key_path": "Attributes/group",
-	"delimiters": ","
-}
-```
-
-#### functions
-
-```json
-"functions": 
-{
-	"get": 
-	[
-		{
-			"function_id": "onoff",
-			"class_name": "io.swagger.model.OnOff",
-			"requirements": 
-			[
-				{
-					"mode": "contains_all",
-					"key_path": "PossibleSets",
-					"attributes": 
-					[
-						"on",
-						"off"
-					],
-					"delimiters": " "
-				}
-			],
-			"properties": 
-			[
-				{
-					"value_name": "isOn",
-					"value_type": "boolean",
-					"default": false,
-					"key_path": "Readings/state/Value",
-					"cases": 
-					[
-						{
-							"extract_mode": "direct",
-							"value": true,
-							"regex": 
-							[
-								"on",
-								"dim([0-9]{1,2}|100)%"
-							]
-						},
-						{
-							"extract_mode": "direct",
-							"value": false,
-							"regex": 
-							[
-								"off"
-							]
-						}
-					]
-				},
-				{
-					"value_name": "timestamp",
-					"value_type": "date-time",
-					"key_path": "Readings/state/Time",
-					"format": "yyyy-MM-dd HH:mm:ss"
-				}
-			]
-		},
-		...
-	],
-	"set": 
-	[
-		{
-			"function_id": "onoff",
-			"class_name": "io.swagger.model.OnOff",
-			"properties": 
-			[
-				{
-					"value_name": "isOn",
-					"value_type": "boolean",
-					"command_type": "set",
-					"reading": "",
-					"cases": 
-					[
-						{
-							"inject_mode": "direct",
-							"value": true,
-							"parameter": "on"
-						},
-						{
-							"inject_mode": "direct",
-							"value": false,
-							"parameter": "off"
-						}
-					]
-				}
-			]
-		},
-		...
-	]
-}
-```
-
-#### Neue Struktur
-
-* Wieso? 
-* Warum? 
-* Neuer Ansatz erklärt
-* Beispiel
+* Neue Module für neue Hersteller
 
 ### Mapping Modes
 
@@ -230,18 +63,9 @@ Beispiel: **fs20.json**
 }
 ```
 
-### Verwendungszweck
-
-### Modularer Ansatz
-
-* Eine Modulbeschreibung pro Hersteller
-* Einfache Erweiterbarkeit
-
-### Erweiterbarkeit
-
-* Neue Module für neue Hersteller
-
 ## JSON Schema
+
+JSON Schema wird verwendet zur Validierung der Struktur und deren Inhalte. Es handelt sich hierbei um eine kontextfreie Grammatik mit der ähnlichen Funktionalität eines regulären Ausdrucks.
 
 ### Definition
 
