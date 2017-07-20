@@ -6,11 +6,11 @@ Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur
 
 **NOTE: UNDER CONSTRUCTION!**
 
-# Einleitung
+## Einleitung
 
 (Todo)
 
-# Für Anwender (FHEM-Nutzer)
+## Für Anwender (FHEM-Nutzer)
 
 In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration des Projektes dokumentiert.
 
@@ -20,7 +20,7 @@ In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration 
 
 [[Unterstützung für ein neues FHEM-Modul hinzufügen]]
 
-# Für Applikations-Entwickler (API-Nutzer)
+## Für Applikations-Entwickler (API-Nutzer)
 
 Dieses Kapitel richtet sich an Entwickler, welche die Funktionalität der API in ihrer Software verwenden wollen, um darüber in FHEM eingerichtete Geräte zu steuern
 
@@ -30,7 +30,7 @@ Dieses Kapitel richtet sich an Entwickler, welche die Funktionalität der API in
 
 [[Generierung von Client-Code]]
 
-# Für (potentielle) Developer
+## Für (potentielle) Developer
 
 In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung des Projekts für Entwickler vermittelt. Zudem wird auf geplante Erweiterungen hingewiesen.
 
@@ -42,7 +42,7 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 [[Json-Schema Validierung für Module Descriptions]]
 
-## Erweiterung der Funktionalität
+### Erweiterung der Funktionalität
 
 1. [[Hinzufügen einer neuen Funktion zur API]]
 1. [[Hinzufügen eines neuen Mapping-Modes]]
