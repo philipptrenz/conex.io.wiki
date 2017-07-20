@@ -8,7 +8,7 @@ Hier werden weiterführende Informationen zur Installation und Nutzung sowie zur
 
 ## Einleitung
 
-(Todo)
+(TODO)
 
 ## Für Anwender (FHEM-Nutzer)
 
@@ -50,3 +50,5 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 1. [[Anpassen der Json-Schema Beschreibung]]
 
 ## Glossar
+
+(TODO)
