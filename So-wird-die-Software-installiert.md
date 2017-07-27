@@ -11,6 +11,11 @@ Folgende Software muss auf dem Zielsystem installiert sein:
 * Maven
 * git
 
+Auf einem Raspberry Pi ist dies einfach über folgenden Befehl möglich:
+```shell
+sudo apt-get update && sudo apt-get install oracle-java8-jdk maven git
+```
+
 # Konfiguration in FHEM
 
 Die Applikation nutzt zur Anbindung an FHEM den _jsonlist2_-Befehl zum initialen Abruf aller Geräte und anschließend eine Instanz des FHEM-Moduls _FHEMWEB_ zum Empfang von Statusänderungen an Geräten. Der Übersicht wegen ist es sinnvoll, für die Verbindung zwischen FHEM und conex.io eine eigene _FHEMWEB_-Instanz anzulegen.
