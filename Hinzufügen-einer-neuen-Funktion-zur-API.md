@@ -108,4 +108,4 @@ Hierbei sollte möglichst genau spezifiziert werden, um welchen Datentyp es sich
 
 Wurde die Datei _api-spec.yaml_ wie beschrieben erweitert, wird bei einem Neustart der Anwendung mit Hilfe von [Swagger Codegen](https://swagger.io/swagger-codegen/) anhand der Spezifikation eine neue Java-Klasse generiert, welche nun als Container für diese Funktionalität genutzt werden kann. 
 
-Im nächsten Schritt wird beschrieben, wie ein neuer Mapping-Mode zur Konvertierung der FHEM-Werte zur einheitlichen conex.io-Darstellung hinzugefügt werden kann, falls die vorhandenen Mapping-Modes nicht ausreichen.
+Im [nächsten Schritt](https://github.com/philipptrenz/conex.io/wiki/Hinzufügen-eines-neuen-Mapping-Modes) wird beschrieben, wie ein neuer Mapping-Mode zur Konvertierung der FHEM-Werte zur einheitlichen conex.io-Darstellung hinzugefügt werden kann, falls die vorhandenen Mapping-Modes nicht ausreichen.
