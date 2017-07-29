@@ -68,7 +68,7 @@ Alternativ kann ein JAR-File generiert werden. Hierfür wird der Befehl `mvn pac
 
 # Aufrufen der interaktiven API-Dokumentation
 
-Unter folgender Adresse kann nach dem Starten der Anwendung die interaktive API-Dokumentation betrachtet werden und Anfragen an die API gestellt werden:
+Unter folgender Adresse kann nach dem Starten der Anwendung die interaktive API-Dokumentation betrachtet werden und Anfragen an die API gestellt werden. Die Platzhalter `<fhem.url` und `<fhem.port>` müssen mit den in der _application.properties_ gesetzten Werten ersetzt werden.
 
 ```
 http://<fhem.url>:<fhem.port>/v0
