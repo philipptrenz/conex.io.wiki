@@ -46,8 +46,8 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 Zum Stand August 2017 implementiert conex.io drei Functions (Funktionalitäten, auch _Device Function Descriptions_):
 * **OnOff**: An- und Ausschalten von Geräten
-* **Dimmer**: Helligkeitseinstellung bei Lampen
-* **ColorDimmer**: Helligkeits- und Farbeinstellung der Lampen
+* **Dimmer**: Helligkeitseinstellung für Lampen
+* **ColorDimmer**: Helligkeits- und Farbeinstellung für Lampen
 
 Das Systemdesign von conex.io ist dynamisch ausgelegt, sodass weitere Funktionalität, wie für Heizungs- oder Multimedia-Steuerung und ähnliches hinzugefügt werden kann. Im Nachfolgenden wird ein Leitfaden hierfür gegeben.
 
