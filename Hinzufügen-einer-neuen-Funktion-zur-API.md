@@ -10,7 +10,7 @@ In der Datei `src/main/resources/api-spec.yaml` befindet sich die API-Spezifikat
 
 # Erweitern der Funktionalität
 
-Im unteren Abschnitt der Spezifikation finden sich die API-Models:
+Im unteren Bereich der Spezifikation finden sich die API-Models der _Functions_:
 
 ```yaml
 [...]
@@ -67,4 +67,15 @@ Im unteren Abschnitt der Spezifikation finden sich die API-Models:
             maximum: 255
             default: 0
 [...]
+```
+
+Da ein API-Endpunkt ein spezifisches Model erwartet und nur so Typsicherheit garantiert werden kann, wird eine Vererbungshierarchie genutzt. Dabei erwarten die API-Endpunkte stets den Typ `Function`, welcher als Attribut die `function_id` enthält.
+
+Letztlich ist mit der Definition von `function_id` als _discriminator_ definiert, dass dieser Wert für die Auswahl der richtigen Mapping-Klasse verwendet wird. Entsprechend muss der Attribut-Wert von `function_id` dem Klassennamen entsprechen, also _OnOff_, _Dimmer_ oder _ColorDimmer_. Die Groß-/Kleinschreibung muss hierbei beachtet werden.
+
+Die von `Function` abgeleiteten Klassen müssen nun `Function` als ihre Basisklasse definieren, was wie folgt geschieht:
+
+```yaml
+allOf:
+      - $ref: '#/definitions/Function'
 ```
