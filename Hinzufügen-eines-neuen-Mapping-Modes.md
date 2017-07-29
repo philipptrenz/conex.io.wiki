@@ -7,4 +7,4 @@ Es werden drei verschiedene Mapping-Modes verwendet:
 * Injection Modes
 * Requirement Modes
 
-(TODO)
+**TO BE CONTINUED**
