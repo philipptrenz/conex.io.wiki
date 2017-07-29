@@ -65,3 +65,11 @@ mvn spring-boot:run
 ```
 
 Alternativ kann ein JAR-File generiert werden. Hierfür wird der Befehl `mvn package` ausgeführt. Die generierte JAR-Datei wird im Ordner `target` des Projektverzeichnisses abgelegt und kann nach Wechseln in den Ordner mit dem Befehl `java -jar conex.io-*.jar` ausgeführt werden.
+
+# Aufrufen der interaktiven API-Dokumentation
+
+Unter folgender Adresse kann nach dem Starten der Anwendung die interaktive API-Dokumentation betrachtet werden und Anfragen an die API gestellt werden:
+
+```
+http://<fhem.url>:<fhem.port>/v0
+```
