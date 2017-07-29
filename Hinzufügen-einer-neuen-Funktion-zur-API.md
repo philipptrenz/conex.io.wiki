@@ -2,13 +2,13 @@ Im Nachfolgenden wird das Hinzufügen neuer Funktionalität (Function, auch _Dev
 
 In der Datei `src/main/resources/api-spec.yaml` befindet sich die API-Spezifikation, welche mit dem [Swagger Editor](http://editor.swagger.io) erstellt wurde. 
 
-# Öffnen der API-Spezifikation im Swagger Editor
+## Öffnen der API-Spezifikation im Swagger Editor
 
 * Navigiere zu [Swagger Editor](http://editor.swagger.io)
 * Wähle `File > Import URL`
 * Gib `https://raw.githubusercontent.com/philipptrenz/conex.io/master/src/main/resources/api-spec.yaml` ein
 
-# Erweitern der Funktionalität
+## Functions und die API-Spezifikation
 
 Im unteren Bereich der Spezifikation finden sich die API-Models der _Functions_:
 
@@ -81,3 +81,5 @@ allOf:
 ```
 
 Jedoch ist auch das Erben von einem Model unter `Function` möglich. So erbt `ColorDimmer` von `Dimmer` und erhält hierbei neben der `function_id` von `Function` auch das Attribut `value`, welches die Helligkeit eines Leuchtmittels definiert. Dadurch wird in `ColorDimmer` lediglich die Attribute `hue` und `saturation` benötigt, um Farbwerte im Farbmodell [HSV](https://de.wikipedia.org/wiki/HSV-Farbraum) darstellen zu können.
+
+## Erweitern der Funktionalität
