@@ -1,2 +1,5 @@
 TODO:
-* Beschreibung der YAML-Datei, dass Models generiert werden (und nicht im Repo liegen)
+* Beschreibung der YAML-Datei
+** Function-Model mit Vererbung
+** Models werden generiert (und nicht im Repo liegen)
+** ...
