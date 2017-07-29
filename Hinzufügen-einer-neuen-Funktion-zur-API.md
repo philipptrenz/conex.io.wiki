@@ -88,16 +88,24 @@ Ein Model, welches die Temperatur von Temperatursensoren wiedergibt könnte wie 
 
 ```yaml
 Temperature:
-	description: Generic temperature
-	allOf:
-		- $ref: '#/definitions/Function'
-		- properties:
-			value:
-				description: Temperature value in Kelvin
-				type: number
-				minimum: 0
-				default: 0
-			timestamp:
-				type: string
-				format: date-time
+  description: Generic temperature
+  allOf:
+    - $ref: '#/definitions/Function'
+    - properties:
+        value:
+          description: Temperature value in Kelvin
+          type: number
+          minimum: 0
+          default: 0
+        timestamp:
+          type: string
+          format: date-time
 ```
+
+Zuerst wird dem Model ein aussagekräftiger Name und eine Beschreibung geben. Nun wird wie oben beschrieben die Vererbung zu `Function` oder einem Model unter `Function` definiert. Schließlich werden die Attribute dieses Models festgelegt. 
+
+Hierbei sollte möglichst genau spezifiziert werden, um welchen Datentyp es sich handelt, in welchem Wertebereich die Werte liegen dürfen und auch die Vergabe von Default-Werten ist meist sinnvoll. Eine ausführliche Dokumentation der möglichen Definitionen ist in der [**Swagger (OpenAPI) Specification**](https://swagger.io/specification/#items-object-50) zu finden.
+
+Wurde die Datei _api-spec.yaml_ wie beschrieben erweitert, wird bei einem Neustart der Anwendung mit Hilfe von [Swagger Codegen](https://swagger.io/swagger-codegen/) anhand der Spezifikation eine neue Java-Klasse generiert, welche nun als Container für diese Funktionalität genutzt werden kann. 
+
+Im nächsten Schritt wird beschrieben, wie ein neuer Mapping-Mode zur Konvertierung der FHEM-Werte zur einheitlichen conex.io-Darstellung hinzugefügt werden kann, falls die vorhandenen Mapping-Modes nicht ausreichen.
