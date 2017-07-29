@@ -80,4 +80,4 @@ allOf:
       - $ref: '#/definitions/Function'
 ```
 
-Jedoch ist auch das Erben von einem Model unter `Function` möglich. So erbt `ColorDimmer` von `Dimmer` und erhält hierbei neben der `function_id` von `Function` auch das Attribut `value`, welches die Helligkeit eines Leuchtmittels definiert. Dadurch wird in `ColorDimmer` lediglich die Attribute `hue` und `saturation` benötigt, um Farbwerte im Farbmodell [_HSV_](https://de.wikipedia.org/wiki/HSV-Farbraum) darstellen zu können
+Jedoch ist auch das Erben von einem Model unter `Function` möglich. So erbt `ColorDimmer` von `Dimmer` und erhält hierbei neben der `function_id` von `Function` auch das Attribut `value`, welches die Helligkeit eines Leuchtmittels definiert. Dadurch wird in `ColorDimmer` lediglich die Attribute `hue` und `saturation` benötigt, um Farbwerte im Farbmodell [HSV](https://de.wikipedia.org/wiki/HSV-Farbraum) darstellen zu können.
