@@ -87,17 +87,17 @@ Jedoch ist auch das Erben von einem Model unter `Function` möglich. So erbt `Co
 Ein Model, welches die Temperatur von Temperatursensoren wiedergibt könnte wie folgt aussehen:
 
 ```yaml
-  Temperature:
-    description: Generic temperature
-    allOf:
-      - $ref: '#/definitions/Function'
-      - properties:
-          value:
-            description: Temperature value in Kelvin
-            type: number
-            minimum: 0
-            default: 0
-          timestamp:
-            type: string
-            format: date-time
+Temperature:
+	description: Generic temperature
+	allOf:
+		- $ref: '#/definitions/Function'
+		- properties:
+			value:
+				description: Temperature value in Kelvin
+				type: number
+				minimum: 0
+				default: 0
+			timestamp:
+				type: string
+				format: date-time
 ```
