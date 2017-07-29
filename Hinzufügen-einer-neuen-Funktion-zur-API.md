@@ -83,3 +83,21 @@ allOf:
 Jedoch ist auch das Erben von einem Model unter `Function` möglich. So erbt `ColorDimmer` von `Dimmer` und erhält hierbei neben der `function_id` von `Function` auch das Attribut `value`, welches die Helligkeit eines Leuchtmittels definiert. Dadurch wird in `ColorDimmer` lediglich die Attribute `hue` und `saturation` benötigt, um Farbwerte im Farbmodell [HSV](https://de.wikipedia.org/wiki/HSV-Farbraum) darstellen zu können.
 
 ## Erweitern der Funktionalität
+
+Ein Model, welches die Temperatur von Temperatursensoren wiedergibt könnte wie folgt aussehen:
+
+```yaml
+  Temperature:
+    description: Generic temperature
+    allOf:
+      - $ref: '#/definitions/Function'
+      - properties:
+          value:
+            description: Temperature value in Kelvin
+            type: number
+            minimum: 0
+            default: 0
+          timestamp:
+            type: string
+            format: date-time
+```
