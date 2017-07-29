@@ -36,10 +36,6 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 [[Die Softwarearchitektur]]
 
-[[Die API-Spezifikation]]
-
-[[Die Module Descriptions]]
-
 [[Das Projekt in einer IDE öffnen]]
 
 [[Known issues]]
