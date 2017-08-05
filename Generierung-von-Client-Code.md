@@ -18,7 +18,7 @@ Die nun in die yaml-Datei eingebundene Funktion, lässt sich nun vom swagger-cod
 * die Funktionen wurden nun im Verzeichnis src/main/java/io/swagger/model generiert
 
 **Mittels Kommandozeile:**
-* Versichere dich das Maven installiert ist (ein „mvn“ genügt als Versuch in der Kommandozeile)
+* Versichere dich, dass Maven installiert ist (ein „mvn“ genügt als Versuch in der Kommandozeile)
 * Steuere ins Verzeichnis des Projektes
 * führe nun ein mvn compile oder mvn build aus.
 * die Funktionen wurden nun im Verzeichnis src/main/java/io/swagger/model generiert
