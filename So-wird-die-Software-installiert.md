@@ -73,3 +73,8 @@ Unter folgender Adresse kann nach dem Starten der Anwendung die interaktive API-
 ```
 http://<fhem.url>:<fhem.port>/v0
 ```
+
+# conex.io beim Booten ausführen
+
+Das Spring-Framework bietet die Möglichkeit, eine vollständig ausführbare Applikation für Unix-Systeme (z.B. Raspberry Pi) zu erstellen, womit conex.io als Service im System konfiguriert werden kann, um unter anderem die Applikation beim Starten des Betriebssystems automatisch auszuführen. Nähere Informationen dazu sind hier zu finden: 
+https://docs.spring.io/spring-boot/docs/current/reference/html/deployment-install.html
