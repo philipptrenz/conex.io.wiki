@@ -78,5 +78,7 @@ http://<fhem.url>:<fhem.port>/v0
 
 Das Spring-Framework bietet die Möglichkeit, eine vollständig ausführbare Applikation für Unix-Systeme (z.B. Raspberry Pi) zu erstellen, womit conex.io als Service im System konfiguriert werden kann, um unter anderem die Applikation beim Starten des Betriebssystems automatisch auszuführen. 
 
+Im oben beschriebenen Weg zur Generierung der JAR-Datei sind bereits alle nötigen Einstellungen vorgenommen. Wird die generierte JAR auf Debian-basierten Systemen mit einem Softlink mit dem Namen `conex.io` in das Verzeichnis `/etc/init.d/` verlinkt, kann die Applikation als Service via `service conex.io start` angesprochen werden. Mit dem Befehl `update-rc.d myapp defaults <priority>` kann nun der Autostart bei Boot des Systems festgelegt werden.
+
 Nähere Informationen dazu sind hier zu finden: 
 https://docs.spring.io/spring-boot/docs/current/reference/html/deployment-install.html
