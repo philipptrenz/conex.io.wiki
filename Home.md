@@ -54,7 +54,6 @@ Zum Stand August 2017 implementiert conex.io drei Functions (Funktionalitäten, 
 Das Systemdesign von conex.io ist dynamisch ausgelegt, sodass weitere Funktionalität, wie für Heizungs- oder Multimedia-Steuerung und ähnliches hinzugefügt werden kann. Im Nachfolgenden wird ein Leitfaden hierfür gegeben.
 
 1. [[Hinzufügen einer neuen Funktion zur API]]
-1. [[Hinzufügen eines neuen Mapping-Modes]]
 1. [[Erweitern der Module Descriptions]]
 1. [[Anpassen der Json-Schema Beschreibung]]
 
