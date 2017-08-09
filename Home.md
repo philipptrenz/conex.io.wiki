@@ -20,7 +20,7 @@ In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration 
 
 [[Was ist eine Module Description?]]
 
-[[Wie funktionieren die Module Descriptions?]]
+[[So funktionieren Module Descriptions]]
 
 [[Unterstützung für ein neues FHEM-Modul hinzufügen]]
 
