@@ -42,4 +42,39 @@ Bei diesem Beispiel muss für eine erfolgreiche Funktionszuordnung der Inhalt de
 "on on-for-timer off off-for-timer"
 ```
 
+### one_of
+
+...
+
+
+## Extraction Modes
+
+...
+
+### direct
+
+...
+
+### range
+
+...
+
+### contraint
+
+...
+
+## Injection Modes
+
+...
+
+###  direct
+
+...
+
+### range
+
+...
+
+### from_to
+
 ...
