@@ -108,4 +108,12 @@ Hierbei sollte möglichst genau spezifiziert werden, um welchen Datentyp es sich
 
 Wurde die Datei _api-spec.yaml_ wie beschrieben erweitert, wird bei einem Neustart der Anwendung mit Hilfe von [Swagger Codegen](https://swagger.io/swagger-codegen/) anhand der Spezifikation eine neue Java-Klasse generiert, welche nun als Container für diese Funktionalität genutzt werden kann. 
 
-Im [nächsten Schritt](https://github.com/philipptrenz/conex.io/wiki/Hinzufügen-eines-neuen-Mapping-Modes) wird beschrieben, wie ein neuer Mapping-Mode zur Konvertierung der FHEM-Werte zur einheitlichen conex.io-Darstellung hinzugefügt werden kann, falls die vorhandenen Mapping-Modes nicht ausreichen.
+## Erweitern der Mapping Modes
+
+Für das Konvertieren von Gerätewerten aus FHEM zur conex.io-Konvention beziehungsweise aus der conex.io-Konvention in den Wertebereich eines FHEM-Moduls (für die Erstellung von FHEM-Befehlen) wurden zwei Arten von Mapping Modes erstellt, welche [hier](https://github.com/philipptrenz/conex.io/wiki/So-funktionieren-Module-Descriptions) erläutert sind. Die Extraction Modes und Injection Modes werden in der Module Description als Strategie für die Konvertierung von Werten verwendet. 
+
+Wird die Anwendung um neue Funktionalität erweitert kann es passieren, dass die bisher definierten Mapping Modes zur Konvertierung von Werten für die neuen Funktionswerte nicht ausreichend sind. An dieser Stelle müssen neue Konvertierungsstrategien erdacht und implementiert werden.
+
+Das Mapping von Werten von FHEM nach conex.io geschieht mit Hilfe der Extraction Modes in der Java-Klasse `src/main/java/mapping/get/functionMapper/ValueExtractor.java`. Für die Konvertierung von der conex.io-Konvention zurück in die modulspezifischen FHEM-Werte sind die Injection Modes in der Klasse `src/main/java/mapping/set/FunctionValueToFHEMValueMapper.java` implementiert.
+
+Da die eventuell benötigte Konvertierungsstrategie nicht vorhersehbar ist, kann an dieser Stelle keine konkrete Anleitung gegeben werden. In jedem Fall sind jedoch nach Implementierung und Testen neue Modes in der Dokumentation zu den Module Descriptions in ihrer Verwendung und Bedeutung zu erläutern.
