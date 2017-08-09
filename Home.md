@@ -46,8 +46,6 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 [[Json-Schema Validierung für Module Descriptions]]
 
-[[Hinzufügen einer neuen Funktion zur API]]
-
 ### Erweiterung der Funktionalität
 
 Zum Stand August 2017 implementiert conex.io drei Functions (Funktionalitäten, auch _Device Function Descriptions_):
