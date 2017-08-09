@@ -1,8 +1,18 @@
+# Einleitung
 
+# device_id
 
-...
+# type_id
 
-# Mapping Modes
+# rooms
+
+# groups
+
+# functions
+
+## Aufbau
+
+## Mapping Modes
 
 Für das Mapping anhand der Module Description, ist der Mapping Layer zuständig. Dabei wurden für die Zuordnung von Gerätefunktionen und für das Konvertieren von Gerätewerten aus FHEM zur conex.io-Konvention beziehungsweise aus der conex.io-Konvention in den Wertebereich eines FHEM-Moduls für die Erstellung von FHEM-Befehlen folgende Arten von Modi definiert:
 
@@ -10,14 +20,14 @@ Für das Mapping anhand der Module Description, ist der Mapping Layer zuständig
 * Extraction Modes, in Klasse src/main/java/mapping/get/functionMapper/ValueExtractor.java implementiert
 * Injection Modes, in Klasse src/main/java/mapping/set/FunctionValueToFHEMValueMapper.java implementiert
 
-## Requirement Modes
+### Requirement Modes
 
 Die Requirement Modes ermöglichen die Selektierung, ob ein FHEM-Gerät eine entsprechende conex.io-Funktionalität (z.B. OnOnff, Dimmer oder ColorDimmer) unterstützt. Dabei stehen zwei Modi zur Verfügung:
 
 * contains_all
 * one_of
 
-### contains_all
+#### contains_all
 
 Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält. Dabei wird der Inhalt des Knotens als Liste von Strings interpretiert, welche als Trennzeichen die unter "delimiters" definierten Zeichen verwenden. 
 
@@ -44,39 +54,39 @@ Bei diesem Beispiel muss für eine erfolgreiche Funktionszuordnung der Inhalt de
 "on on-for-timer off off-for-timer"
 ```
 
-### one_of
+#### one_of
 
 ...
 
 
-## Extraction Modes
+### Extraction Modes
 
 ...
 
-### direct
+#### direct
 
 ...
 
-### range
+#### range
 
 ...
 
-### contraint
+#### contraint
 
 ...
 
-## Injection Modes
+### Injection Modes
 
 ...
 
-###  direct
+####  direct
 
 ...
 
-### range
+#### range
 
 ...
 
-### from_to
+#### from_to
 
 ...
