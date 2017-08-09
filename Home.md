@@ -20,6 +20,8 @@ In diesem Abschnitt sind hilfreiche Hinweise zur Installation und Konfiguration 
 
 [[Was ist eine Module Description?]]
 
+[[Wie funktionieren die Module Descriptions?]]
+
 [[Unterstützung für ein neues FHEM-Modul hinzufügen]]
 
 ## Für Applikations-Entwickler (API-Nutzer)
