@@ -1,1 +1,3 @@
 * Geht Websocket-Verbindung zwischen FHEM und conex.io verloren, erreichen conex.io keine Geräte-Updates von FHEM mehr. Hier sollte bei fehlschlagender Verbindung ein Neuverbinden versucht werden
+* Der FHEMConnector unterstützt nicht das in FHEM-Sicherheitsfeature "csrfToken", ein Workaround ist in den Anleitungen vermerkt.
+* Wurden nach FHEM-Start Geräte noch nicht geschalten, kann es vorkommen, dass die Readingswerte unbestimmt sind. Damit kann die Anwendung bisher noch nicht umgehen.
