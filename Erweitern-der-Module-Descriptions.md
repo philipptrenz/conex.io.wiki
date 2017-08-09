@@ -39,7 +39,7 @@ Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der
 Bei diesem Beispiel muss für eine erfolgreiche Funktionszuordnung der Inhalt des Knotens _PossibleSets_ zum Beispiel so aussehen:
 
 ```
-on on-for-timer off off-for-timer
+"on on-for-timer off off-for-timer"
 ```
 
 ...
