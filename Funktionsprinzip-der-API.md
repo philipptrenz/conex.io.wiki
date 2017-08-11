@@ -94,15 +94,15 @@ Im Beispiel besitzt die Funktion ColorDimmer nun folgende Werte: `saturation` un
 Sobald die oben beschriebenen Spezifikationen in der yaml-Datei eingepflegt wurden, kann mittels dem swagger-codegen das Funktionsobjekt in der benötigten Entwicklungssprache generiert werden.
 Hierfür gibt es zwei Möglichkeiten: Die Generierung mittels der IDE oder über die Kommandozeile.
 
-Ansteuerung des `swagger-codegen-maven-plugin` über die IDE:
+**Ansteuerung des `swagger-codegen-maven-plugin` über die IDE:**
 * Importiere das Projekt in die IDE
 * Steuere ins Projektverzeichnis
-* Öffne die pom.xml
+* Öffne die `pom.xml`
 * Wähle `Run As...` (oder ähnliche Funktionalität)
 * Wähle `maven build` oder `maven compile` aus
 * Die Funktionen werden im Verzeichnis `io.swagger.model` generiert. (Meist ist eine Aktualisierung des Projektes nach der Generierung nötig!)
 
-Ansteuerung des `swagger-codegen-maven-plugin` über die Kommandozeile:
+**Ansteuerung des `swagger-codegen-maven-plugin` über die Kommandozeile:**
 * Steuere ins Projektverzeichnis
 * führe ein `mvn build` oder `mvn compile` aus
 * Die Funktionen werden im Verzeichnis `io/swagger/model` generiert.
