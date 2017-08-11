@@ -1,26 +1,18 @@
-Über das Framework Swagger lässt sich anhand der API-Spezifikationen der yaml-Datei des Swagger Editors über das Modul Swagger-Codegen serverside und clientside Code in über 40 über 40 Entwicklungssprachen generieren. Im folgenden wird die Verfahrensweise zur Einbindung neuer Funktionalität in die Conex.io API als auch die genereller Code-Generierung der Funktionen  genauer erklärt:
-Damit eine Funktionalität über das Modul Swagger-Codegen generiert werden kann, muss zuerst eine Spezifikation der Funktionalität in der yaml-Datei des Swagger Editor angelegt werden.  
+Über das Framework Swagger lässt sich anhand der API-Spezifikationen der yaml-Datei des Swagger Editors über das Modul Swagger-Codegen serverside und clientside Code in über 40 Entwicklungssprachen generieren. Im folgenden wird die Generierung von Clientside Code für z.B. Endgeräteanwendungen beschrieben.
 
-![](http://i.epvpimg.com/VBQcgab.png)
+In der Datei `src/main/resources/api-spec.yaml` befindet sich die API-Spezifikation, welche mit dem [Swagger Editor](http://editor.swagger.io) erstellt wurde. 
 
-Im Beispiel wird eine Funktion für Geräte erstellt. Eine neue Funktion muss in jedem Fall eine Referenz auf die Defintion Function erhalten. Unter Properties lassen sich dann die Eigenschaften einer Funktion genauer beschreiben. Im Beispiel hat die newFunction einen Boolean-Wert, der standardmäßig als Falsch deklariert ist, und einen Datumswert als String-Datensatz.
-Die nun in die yaml-Datei eingebundene Funktion, lässt sich nun vom swagger-codegen generieren. Hierfür genügt es im IDE oder auch in der Kommandozeile ein Maven build zu erstellen.
+## Öffnen der API-Spezifikation im Swagger Editor
 
-### Wie führe ich einen Building Prozess in Maven aus ?  
+* Navigiere zu [Swagger Editor](http://editor.swagger.io)
+* Wähle `File > Import URL`
+* Gib `https://raw.githubusercontent.com/philipptrenz/conex.io/master/src/main/resources/api-spec.yaml` ein
 
-**In der IDE Entwicklungsumgebung:**
-* Starte die IDE
-* Installiere das Standard Maven-Plugin über den Marketplace
-* Starte die IDE neu
-* Wähle das Projekt aus
-* Steuere ins Verzeichnis der pom.xml Datei und wähle diese aus
-* Führe ein Run as… oder einen ähnlichen Befehl aus und wähle „maven build“
-* die Funktionen wurden nun im Verzeichnis src/main/java/io/swagger/model generiert
+## Client Generierung im Swagger Editor
+* Wähle den Reiter `Generate Client`
+* Wähle die zu generierene Entwicklungssprache aus
+* Nach der Auswahl werden die benötigten Dateien der Entwicklungssprache als `.zip` heruntergeladen.
 
-**Mittels Kommandozeile:**
-* Versichere dich, dass Maven installiert ist (ein „mvn“ genügt als Versuch in der Kommandozeile)
-* Steuere ins Verzeichnis des Projektes
-* führe nun ein mvn compile oder mvn build aus.
-* die Funktionen wurden nun im Verzeichnis src/main/java/io/swagger/model generiert
+![Code-Generierung im Swagger Editor](http://i.epvpimg.com/DWvJfab.png)
 
-![](http://i.epvpimg.com/K80Vdab.png)
+Die Clientside Code-Generierung deckt in keinem Fall eine vollfunktionsfähige Client-Anwendung. Es werden lediglich Anbindungen und Funktionen über weitere Entwicklungsschritte erstellt.
