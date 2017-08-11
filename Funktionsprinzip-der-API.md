@@ -100,12 +100,12 @@ Hierfür gibt es zwei Möglichkeiten: Die Generierung mittels der IDE oder über
 * Öffne die `pom.xml`
 * Wähle `Run As...` (oder ähnliche Funktionalität)
 * Wähle `maven build` oder `maven compile` aus
-* Die Funktionen werden im Verzeichnis `io.swagger.model` generiert. (Meist ist eine Aktualisierung des Projektes nach der Generierung nötig!)
+* Die Funktionen werden im Verzeichnis `src/main/java/io.swagger.model` generiert. (Meist ist eine Aktualisierung des Projektes nach der Generierung nötig!)
 
 **Ansteuerung des `swagger-codegen-maven-plugin` über die Kommandozeile:**
 * Steuere ins Projektverzeichnis
 * führe ein `mvn build` oder `mvn compile` aus
-* Die Funktionen werden im Verzeichnis `io/swagger/model` generiert.
+* Die Funktionen werden im Verzeichnis `src/main/java/io/swagger/model` generiert.
 
 In jedem Fall muss Maven installiert sein!
 
