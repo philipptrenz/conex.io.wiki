@@ -1,16 +1,18 @@
 # Einleitung
 
-# device_id
+Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description. Folgende können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. Unterschiedliche Wertebereiche gleicher Funktionalitäten haben dazu geführt diese in ein einheitliches Format zu konvertieren.
 
-# type_id
+## Struktur/Aufbau
 
-# rooms
+### device_id
 
-# groups
+### type_id
 
-# functions
+### rooms
 
-## Aufbau
+### groups
+
+### functions
 
 ## Mapping Modes
 
