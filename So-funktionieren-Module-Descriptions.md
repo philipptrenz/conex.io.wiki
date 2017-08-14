@@ -92,7 +92,7 @@ conex.io-Gerät
 
 ## Aufbau
 
-Die Struktur der Modul Descriptions wird durch das von uns erstellte Schema beschrieben. Ziel war es alle FHEM-Module mit ihren verschiedenen Eigenschaften zu vereinen. Dies geschieht durch unsere vordefinierte grobe Struktur, die durch ihre festen Bereiche und dynamischen Knoten geprägt wird. Somit können neue Funktionen und neue Module leicht erstellt werden. Die Modul Descriptions werden in folgende Bereiche aufgeteilt:
+Die Struktur der Modul Descriptions wird durch das von uns erstellte Schema beschrieben. Ziel war es alle FHEM-Module mit ihren verschiedenen Eigenschaften zu vereinen. Dies geschieht durch unsere vordefinierte Struktur, die durch ihre festen Bereiche und dynamischen Knoten geprägt wird. Somit können neue Funktionen und neue Module leicht erstellt und hinzugefügt werden. Die Modul Descriptions werden in folgende Bereiche aufgeteilt:
 
 * information
 * device_id
@@ -147,7 +147,7 @@ Die Requirement Modes ermöglichen die Selektierung, ob ein FHEM-Gerät eine ent
 
 #### contains_all
 
-Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten alle im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält. Dabei wird der Inhalt des Knotens als Liste von Strings interpretiert, welche als Trennzeichen die unter "delimiters" definierten Zeichen verwenden. 
+Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten **alle **im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält. Dabei wird der Inhalt des Knotens als Liste von Strings interpretiert, welche als Trennzeichen die unter "delimiters" definierten Zeichen verwenden. 
 
 
 ````json
@@ -174,7 +174,7 @@ Bei diesem Beispiel muss für eine erfolgreiche Funktionszuordnung der Inhalt de
 
 #### one_of
 
-Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten eine im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält.
+Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten **eine** im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält.
 
 ````json
 ...
@@ -197,7 +197,7 @@ Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der
 
 ### Extraction Modes
 
-Die Extraction Modes dienen zum Auslesen und Konvertierung der Werte aus FHEM in das conex.io-Datenformat. Hierfür stehen drei Modi zur Verfügung:
+Die Extraction Modes dienen dem Auslesen und Konvertierung der Werte aus FHEM in das conex.io-Datenformat. Hierfür stehen drei Modi zur Verfügung:
 
 * direct
 * range
@@ -249,7 +249,7 @@ Bei diesem Modus wird der Wert genau einem Wert, welcher im Knoten "value" festg
 ...
 ````
 
-Bei diesem Beispiel muss für eine erfolgreiche Auslesung des Werts der Inhalt des Knotens _STATE_ zum Beispiel so aussehen:
+Bei diesem Beispiel muss für eine erfolgreiche Auslesung des Werts der Inhalt des Knotens _STATE_ zum Beispiel wie folgt aussehen:
 
 ```
 "STATE": "on"
