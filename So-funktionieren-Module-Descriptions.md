@@ -309,10 +309,13 @@ Die Injection Modes dienen dem Zusammenbau eines FHEM konformen Befehls. Hierfü
 
 ####  direct
 
-..
-Bei diesem Modus wird der Wert genau einem Wert, welcher im Knoten "value" festgelegt ist und dem regulären Ausdruck entspricht im Knoten "regex", zugeordnet. 
+Bei diesem Modus wird anhand einer zugewiesen Funktion ein conex.io-Gerät verändert. Hierfür wird der gewünschte Befehl aus dem conex.io-Datenformat in einen FHEM konformen Befehl übersetzt und abgeschickt.
 
 ````json
+...
+"value_name":"value"
+...
+"command_type":"set",
 ...
 {
 	"inject_mode": "direct",
@@ -322,6 +325,7 @@ Bei diesem Modus wird der Wert genau einem Wert, welcher im Knoten "value" festg
 ...
 ````
 
+Bei diesem Beispiel muss für einen erfolgreichen Befehl die Werte aus dem _command_type_-, _value_name_- und _paramenter_-Knoten ausgelesen werden. Der zusammengebaute Befehl sieht wie folgt aus:
 
 ```
 set FS20_Lampe on
@@ -329,8 +333,7 @@ set FS20_Lampe on
 
 #### range
 
-...
-
+Bei diesem Modus wird anhand einer zugewiesen Funktion ein conex.io-Gerät verändert und. Hierfür wird der gewünschte Befehl aus dem conex.io-Datenformat in einen FHEM konformen Befehl übersetzt und abgeschickt.
 
 ````json
 ...
