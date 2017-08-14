@@ -15,4 +15,4 @@ In der Datei `src/main/resources/api-spec.yaml` befindet sich die API-Spezifikat
 
 ![Code-Generierung im Swagger Editor](http://i.epvpimg.com/DWvJfab.png)
 
-Die Clientside Code-Generierung deckt in keinem Fall eine vollfunktionsfähige Client-Anwendung. Es werden lediglich Anbindungen und Funktionen über weitere Entwicklungsschritte erstellt.
+Die Clientside Code-Generierung deckt in keinem Fall eine vollfunktionsfähige Client-Anwendung. Es werden lediglich Anbindungen und Funktionen für weitere Entwicklungsschritte erstellt.
