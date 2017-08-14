@@ -359,27 +359,28 @@ Bei diesem Modus wird zur Übersetzung aus dem conex.io-Datenformat die Genauigk
 
 ````json
 ...
-{
-	"inject_mode": "from_to",
-	"minimum": 0,
-	"maximum": 100,
-	"mapping": [
-		{
-			"from": 0,
-			"to": 0,
-			"parameter": "off"
-		},
-		{
-			"from": 1,
-			"to": 6,
-			"parameter": "dim06%"
-		},
+"inject_mode": "from_to",
+"minimum": 0,
+"maximum": 100,
+"mapping": [
+	{
+		"from": 0,
+		"to": 0,
+		"parameter": "off"
+	},
+	{
+		"from": 1,
+		"to": 6,
+		"parameter": "dim06%"
+	},
+	...
+	{
+		"from": 94,
+		"to": 100,
+		"parameter": "dim100%"
+	}
+]
 ...
-		{
-			"from": 94,
-			"to": 100,
-			"parameter": "dim100%"
-		},
 ````
 
 Bei diesem Beispiel wird folgender Befehl erzeugt, wenn die Lampe auf 94% Helligkeit gestellt werden soll:
