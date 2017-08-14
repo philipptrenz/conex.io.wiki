@@ -1,3 +1,17 @@
 # Erklärung
 
-Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description. Folgende können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. Unterschiedliche Wertebereiche gleicher Funktionalitäten haben dazu geführt diese in ein einheitliches Format zu konvertieren. Hierfür wird das Datenaustauschformat "JSON" verwendet, da dies einfach für Menschen zu lesen und schreiben ist und bereits in FHEM verwendet wird.
+Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description. Folgende können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. Zusätzlich müssen wegen verschiedener Wertebereiche bei gleicher Funktionalität ein einheitliches Datenformat definiert werden. Aus diesem wurde eine dynamische Struktur in _JSON_ entwickelt, um die verschiedenen FHEM-Module zu unterstützen.
+
+## Problematik
+
+In diesem Beispiel wird die Problematik verschiedener Wertebereiche bei der Dimm-Funktion zwischen FS20 und Philips Hue verglichen. Bei FS20 wird der Wert in 6% Intervallen erhöht, wobei Philips Hue einen Helligkeitswert von 0-254 setzen kann.
+
+FS20:
+
+dim06% dim12% dim18% dim25% dim31% dim37% dim43% dim50%
+
+vs
+
+HUEDevice
+
+bri <value> [<ramp-time>]set brighness to <value>; range is 0-254.
