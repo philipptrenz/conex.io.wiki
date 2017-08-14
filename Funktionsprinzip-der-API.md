@@ -1,9 +1,9 @@
 # Funktionsprinzip der API
 
 Der API liegt das Programmierparadigma REST (engl. Representational State Transfer) zu Grunde. REST bezeichnet Prinzipien für das Design von Web Services, die darauf abzielen wie Systemressourcen über HTTP erreicht und verändert werden. Die wesentlichen Prinzipien für RESTful Services sind:
-* Benutze explizite HTTP Methoden
+* Nutzung von expliziten HTTP Methoden
 * Be Stateless (Zustandslosigkeit)
-* Verwendung von Verzeichnis-strukturierten URIs / das Ansprechen jeder einzelnen Ressource explizit
+* Verwendung von Verzeichnis-strukturierten URIs
 * Transfer von XML, JSON, oder Beiden.
 
 Die API erfüllt die Prinzipien der Zustandslosigkeit und des einheitlichen Ressourcentransfers mittels JSON. Dadurch unterliegt die API lediglich einer RESTlike Prägung.
@@ -17,22 +17,21 @@ POST /groups
 POST /functions
 ```
 
-Die Endpunkte sind über die über die URI des Servers, die in der application.properties spezifiziert ist, inklusive des Suffix des jeweiligen Endpunktes erreichbar (z.B. http://127.0.0.1/devices).
+Die Endpunkte sind über die über die URI des Servers inklusive des Suffix des jeweiligen Endpunktes erreichbar (z.B. http://127.0.0.1/devices).
 Die Endpunkte `POST /devices, /rooms, /groups und /functions` benötigen das Filter-Objekt im Request Body (siehe Kapitel Filter-Objekt, Aufbau Filter-Objekt) und liefern folgende Objekte und Listen zurück:
 ```
-POST /devices - Liste von Geräte-Objekt (siehe Device.class)
+POST /devices - Liste von Geräte-Objekten (siehe Device.class)
 POST /rooms - String-Array von room_Ids
 POST /groups - String-Array von group_Ids
 POST /functions - String-Array von function_Ids
 ```
 Der Endpunkt `PATCH /devices` benötigt das Patcher-Objekt (siehe Kapitel Filter-Objekt, Aufbau Patcher-Objekt) im Request Body der Anfrage und liefert den HTTP-Status mit entsprechendem Response Code zurück.
 
-
 ## Filter-Objekt:
-Das Ansprechen der Endpunkte über Verzeichnis-strukturierte URIs wurde nicht verwendet. Die alternative bietet ein dynamisches Request-Filtering. So wird bei einer Anfrage das so genante Filter-Objekt mit den Parametern der Geräte-Ids ebenso wie die Zuordnung über Raum-, Gruppen- und Funktions-Ids übergeben. Das Filter-Objekt lässt sich so jeweils durch die Parameter dynamisch erweitern.
-Die Parameter `device_ids`, `room_ids`, `group_ids` und `function_ids` sind dabei jedoch nicht immer erforderlich. Somit müssen bei einer Anfrage nicht immer alle Parameter im Filter-Objekt, welches im Request Body übermittelt wird, angegeben werden. Das Filter-Objekt ist jedoch in jedem Fall nötig.
+Das Ansprechen der Endpunkte über Verzeichnis-strukturierte URIs wurde nicht verwendet. Die Alternative bietet ein dynamisches Request-Filtering. So wird bei einer Anfrage das so genannte Filter-Objekt mit den Parametern der Geräte-Ids ebenso wie die Zuordnung über Raum-, Gruppen- und Funktions-Ids übergeben. Das Filter-Objekt lässt sich so jeweils durch die Parameter dynamisch erweitern.
+Die Parameter `device_ids`, `room_ids`, `group_ids` und `function_ids` sind dabei jedoch nicht immer erforderlich. Somit müssen bei einer Anfrage nicht immer alle Parameter im Filter-Objekt, welches im Request Body übermittelt wird, angegeben werden. Das Filter-Objekt ist jedoch in jedem Fall notwendig.
 
-Für den Endpunkt `PATCH /devices`, also eine Anfrage zur Statusänderung an Geräten, wird das Filter-Objekt um die zu ändernde Funktion erweitert. Das Patcher-Objekt setzt sich somit aus Filter-Objekt und Funktions-Objekt zusammen. Das Filter-Objekt dient zur Filterung der Geräte und das Funktions-Objekt beinhaltet die Funktion mit `function_id`, dem `value` mit dem zu verändernden Wert.
+Für den Endpunkt `PATCH /devices`, also eine Anfrage zur Statusänderung an Geräten, wird das Filter-Objekt um die zu ändernde Funktion erweitert. Das Patcher-Objekt setzt sich somit aus dem Filter-Objekt und dem Funktions-Objekt zusammen. Das Filter-Objekt dient zur Filterung der Geräte und das Funktions-Objekt beinhaltet die Funktion mit `function_id`, dem `value` mit dem zu verändernden Wert.
 
 ### Aufbau Filter-Objekt:
 ```
@@ -68,7 +67,7 @@ Für den Endpunkt `PATCH /devices`, also eine Anfrage zur Statusänderung an Ger
 ```
 
 ## Design API:
-Das Design wurde mittels des Frameworks Swagger erstellt. Swagger bietet neben seinem Editor für die Erstellung und Pflege einer API auch noch Erweiterungen wie das swagger-codegen oder auch die Swagger UI. Anhand einer yaml-Datei lassen sich Kernelemente, Endpunkte und Spezifikation einer API beschreiben. Mit dieser Beschreibung nach Open-API-Spezifikation ist es möglich über die Swagger UI auch eine interaktive Dokumentation als Webinterface zu generieren.
+Das Design der API wurde mittels des Frameworks Swagger erstellt. Swagger bietet neben seinem Editor für die Erstellung und Pflege einer API auch noch Erweiterungen wie das swagger-codegen oder auch die Swagger UI. Anhand einer yaml-Datei lassen sich Kernelemente, Endpunkte und Spezifikation einer API beschreiben. Mit dieser Beschreibung nach Open-API-Spezifikation ist es möglich über die Swagger UI auch eine interaktive Dokumentation als Webinterface zu generieren.
 Über das `swagger-codegen` ist es zudem möglich, die beschriebenen API-Spezifikationen des Swagger Editors als Clientside oder Serverside Code in über 40 Entwicklungssprachen zu generieren zu lassen. Da auch eine Integration in das Framework Spring unterstützt wird, lässt sich der so generierte Code direkt in die API einpflegen.  
 
 Sämtliche Geräte-Funktionalitäten werden ausschließlich im Swagger Editor angelegt und mittels swagger-codegen als Java-Objekt generiert.
@@ -78,8 +77,8 @@ Alle Funktionsobjekte (Java-Klassen) der Geräte werden nicht im Projektumfang m
 
 ![Beispiel Funktion: Dimmer](http://i.epvpimg.com/b9NUeab.png)
 
-Das folgende Beispiel zeigt eine Beispielspezifikation der Funktion Dimmer. Die Eigenschaften einer Funktion nach Open-API-Spezifikation setzt sich aus dem Namen, der Beschreibung, dem Typ, der Funktionsreferenz und den Properties zusammen.
-Eine Funktion beginnt dabei immer mit dem Namen, gefolgt von der `description` und dem `type: object`. In `allOf` werden die Objektreferenz `$ref = '#/definitions/Function'` für die Vererbung und die `properties` mit den tatsächlichen Werten und Wertebereichen angegeben.
+Das folgende Beispiel zeigt eine Spezifikation der Funktion Dimmer. Die Eigenschaften einer Funktion nach Open-API-Spezifikation setzen sich aus dem Namen, der Beschreibung, dem Typ, der Funktionsreferenz und den Properties zusammen.
+Eine Funktion beginnt dabei immer mit dem Namen, gefolgt von der `description` und dem `type: object`. In `allOf` werden die Objektreferenz `$ref = '#/definitions/Function'` für die Vererbung und die `properties` mit den verfügbaren Werten und Wertebereichen angegeben.
 Im Beispiel der Funktion Dimmer wird ein `value` also ein Wert vom Typ `integer` mit dem Wertebereich `minimum: 0` bis `maximum: 255` und dem Standardwert (`default: 0`) 0 angelegt.
 Als weiterer Wert wird ein Zeitstempel - `timestamp` - mit dem Typ `string` und dem Format: Datum (`format: date`) beschrieben.
 Die Bezeichnung `value` oder `timestamp` sind dabei keine Schlüsselwörter, sondern folgen der eigenen Namenskonvention.
@@ -90,6 +89,8 @@ Die Bezeichnung `value` oder `timestamp` sind dabei keine Schlüsselwörter, son
 
 Die Funktion `ColorDimmer` zeigt zu dem auch die Möglichkeiten neuer Werte nach eigener Namenskonvention und der Vererbungshierachie auf. Die Funktion `ColorDimmer` referenziert auf die Funktion `Dimmer` und nicht auf das `Funktion`sobjekt. Das ermöglicht die Werte der Funktion `Dimmer` auch in der Funktion `ColorDimmer` nutzen zu können, ohne, dass eine erneute Spezifikation in der Funktion `ColorDimmer` notwendig ist.
 Im Beispiel besitzt die Funktion ColorDimmer nun folgende Werte: `saturation` und `hue` als auch `value` und `timestamp`.
+
+## Codegenerierung der Funktionen
 
 Sobald die oben beschriebenen Spezifikationen in der yaml-Datei eingepflegt wurden, kann mittels dem swagger-codegen das Funktionsobjekt in der benötigten Entwicklungssprache generiert werden.
 Hierfür gibt es zwei Möglichkeiten: Die Generierung mittels der IDE oder über die Kommandozeile.
