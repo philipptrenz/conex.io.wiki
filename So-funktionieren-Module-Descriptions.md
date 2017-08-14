@@ -9,7 +9,7 @@ Alle Informationen werden zum Start der Software aus FEHM ausgelesen und Anhand 
 
 ## Beispiel
 
-Das folgende Beispiel beschreibt den Interpretationsablauf eines FS20-Gerät aus FHEM in die conex.io API:
+Das folgende Beispiel beschreibt die Interpreation eines FS20-Gerät aus FHEM:
 
 FHEM-Gerät:
 ````json
