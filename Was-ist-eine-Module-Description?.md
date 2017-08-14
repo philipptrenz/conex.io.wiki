@@ -8,10 +8,14 @@ In diesem Beispiel wird die Problematik verschiedener Wertebereiche bei der Dimm
 
 FS20:
 
+```
 dim06% dim12% dim18% dim25% dim31% dim37% dim43% dim50%
+```
 
 vs
 
 HUEDevice
 
+```
 bri <value> [<ramp-time>]set brighness to <value>; range is 0-254.
+```
