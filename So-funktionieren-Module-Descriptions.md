@@ -140,14 +140,14 @@ Für das Mapping anhand der Module Description, ist der Mapping Layer zuständig
 
 ### Requirement Modes
 
-Die Requirement Modes ermöglichen die Selektierung, ob ein FHEM-Gerät eine entsprechende conex.io-Funktionalität (z.B. OnOnff, Dimmer oder ColorDimmer) unterstützt. Dabei stehen zwei Modi zur Verfügung:
+Die Requirement Modes ermöglichen die Selektierung, ob ein FHEM-Gerät eine entsprechende conex.io-Funktionalität (z.B. OnOff, Dimmer oder ColorDimmer) unterstützt. Dabei stehen zwei Modi zur Verfügung:
 
 * contains_all
 * one_of
 
 #### contains_all
 
-Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält. Dabei wird der Inhalt des Knotens als Liste von Strings interpretiert, welche als Trennzeichen die unter "delimiters" definierten Zeichen verwenden. 
+Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten alle im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält. Dabei wird der Inhalt des Knotens als Liste von Strings interpretiert, welche als Trennzeichen die unter "delimiters" definierten Zeichen verwenden. 
 
 
 ````json
@@ -174,7 +174,7 @@ Bei diesem Beispiel muss für eine erfolgreiche Funktionszuordnung der Inhalt de
 
 #### one_of
 
-Text
+Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten eine im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält.
 
 ````json
 ...
@@ -197,9 +197,40 @@ Text
 
 ### Extraction Modes
 
+Die Extraction Modes dienen zum Auslesen und Konvertierung der Werte aus FHEM in das conex.io-Datenformat. Hierfür stehen drei Modi zur Verfügung:
+
 * direct
 * range
 * constraint
+
+#### conex.io-Datenformate
+
+##### OnOff
+
+* Beschreibung: Generic On-Off switch
+* type: boolean
+
+
+##### Dimmer
+
+* Beschreibung: Generic slider
+* type: integer
+* minimum: 0
+* maximum: 255
+
+##### ColorDimmer(Erbt von Dimmer)
+
+Hue:
+* Beschreibung: Color value in degrees
+* type: integer
+* minimum: 0
+* maximum: 359
+
+Saturation:
+* Beschreibung: Saturation of color
+* type: integer
+* minimum: 0
+* maximum: 255
 
 #### direct
 
