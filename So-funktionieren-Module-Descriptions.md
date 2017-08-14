@@ -1,18 +1,140 @@
 # Einleitung
 
-Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description. Folgende können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. Unterschiedliche Wertebereiche gleicher Funktionalitäten haben dazu geführt diese in ein einheitliches Format zu konvertieren.
+Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description. Folgende können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. Unterschiedliche Wertebereiche gleicher Funktionalitäten haben dazu geführt diese in ein einheitliches Format zu konvertieren. Hierfür wird das Datenaustauschformat "JSON" verwendet, da dies einfach für Menschen zu lesen und schreiben ist und bereits in FHEM verwendet wird.
 
-## Struktur/Aufbau
+## Prozess
+
+Alle Informationen werden zum Start der Software aus FEHM ausgelesen und Anhand der dafür vorliegenden Modul Description interpretiert. Folgende Schritte werden dafür durchlaufen:
+
+1. Informationen werden aus "jsonlist2" ausgelesen
+2. Anwendung der Interpratationsvorschriften für die von FHEM gelieferten Werte
+3. Zuordnung der zutreffenden Funktionen
+4. Werte Konvertierung in unser einheitliches Datenformat
+
+### Beispiel anhand eines FS20 Geräts
+
+FHEM-Gerät:
+````json
+{ 
+    "Name": "FS20_Lampe", 
+    "PossibleSets": "dim06% dim100% dim12% dim18% ... off ... on ...",     
+    "PossibleAttrs": " ... ",
+    "Internals": { 
+	 "BTN": "56", 
+	"DEF": "1234 56", 
+	"NAME": "FS20_Lampe", 
+	"NR": "85", 
+	"STATE": "dim75%", 
+	"TYPE": "FS20", 
+	"XMIT": "1234" 
+     }, 
+    "Readings": {
+	 "state": { "Value":"dim75%", "Time":"2017-08-06 12:43:47" } }, 
+    "Attributes": { 
+	 "IODev": "CCD", 
+	 "model": "fs20di", 
+	"room": "Wohnzimmer" 
+    } 
+}
+````
+
+Modul Description
+````json
+{
+    "value_name":"value",
+    "value_type": "integer",
+    "default": 0,
+    "key_path": "Readings/state/Value",
+    "cases": [
+        {
+            "extract_mode": "range",
+            "minimum": 0,
+            "maximum": 100,
+            "regex": "dim([0-9]{1,2}|100)%"
+        },
+        {
+            "extract_mode": "direct",
+            "constraint": "min",
+            "regex": [ "off" ]
+        },
+        {
+            "extract_mode": "direct",
+           "constraint": "max",
+            "regex": [ "on" ]
+        }
+    ]
+}
+````
+
+conex.io-Gerät
+````json
+{
+    "devices": [
+        {
+        "device_id": "FS20_Lampe",
+        "type_id": "fs20",
+        "room_ids": [
+                "Wohnzimmer"
+        ],
+        "group_ids": [ ],
+        "functions": [
+                {
+                        "function_id": "OnOff",
+                        "isOn": true,
+                        "timestamp": "2017-08-06T10:43:47.000Z"
+                },
+                {
+                        "function_id": "Dimmer",
+                        "value": 191,
+                        "timestamp": "2017-08-06T10:43:47.000Z"
+                 }
+        ]
+}
+````
+
+## Aufbau
+
+Die Struktur der Modul Descriptions wird durch das von uns erstellte Schema beschrieben. Ziel war es alle FHEM-Module mit ihren verschiedenen Eigenschaften zu vereinen. Dies geschieht durch unsere vordefinierte grobe Struktur, die durch ihre festen Bereiche und dynamischen Knoten geprägt wird. Somit können neue Funktionen und neue Module leicht erstellt werden. Die Modul Descriptions werden in folgende Bereiche aufgeteilt:
+
+* information
+* device_id
+* type_id
+* rooms
+* groups
+* functions
+
+### information
+
+Im Bereich "information" werden alle Grundeigenschaften der Moduldescription beschrieben und beinhalten folgende Knoten:
+
+* filename: Dateiname der Modul Description
+* description: Kurze Beschreibung über das Modul
+* author: Ersteller der Datei
+* last_edited: Datum der letzten Änderung
 
 ### device_id
 
+Im "key_path"-Knoten steht der Pfad zur Auslesung des Names.
+
 ### type_id
+
+Im "key_path"-Knoten steht der Pfad zur Auslesung des Modells.
 
 ### rooms
 
+Im "key_path"-Knoten befindet sich der Pfad zur Auslesung der Räume. Zusätzlich muss im "delimiters"-Knoten das Trennungszeichen angeben werden, wenn sich das Gerät in mehr als einem Raum befindet.
+
 ### groups
 
+Im "key_path"-Knoten befindet sich der Pfad zur Auslesung der Gruppen. Zusätzlich muss im "delimiters"-Knoten das Trennungszeichen angeben werden, wenn sich das Gerät in mehr als einer Gruppe befindet.
+
 ### functions
+
+Aktuell unterstützte Funktionalitäten:
+
+* OnOff
+* Dimmer
+* Color-Dimmer
 
 ## Mapping Modes
 
