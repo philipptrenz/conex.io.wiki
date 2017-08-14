@@ -70,9 +70,9 @@ Text
 			"ctdimmer",
 			"colordimmer",
 			"extcolordimmer"
-			]
-		}
-	],
+		]
+	}
+],
 ...
 ````
 
