@@ -333,24 +333,29 @@ set FS20_Lampe on
 
 #### range
 
-Bei diesem Modus wird anhand einer zugewiesen Funktion ein conex.io-Gerät verändert und. Hierfür wird der gewünschte Befehl aus dem conex.io-Datenformat in einen FHEM konformen Befehl übersetzt und abgeschickt.
+Bei diesem Modus wird ein conex.io-Gerät durch eine zugewiesene Funktion verändert. Zur Erstellung eines FHEM-Befehlt wird die gewünschte Information aus dem conex-io-Datenformat extrahiert und in das FHEM-Modul spezifische Format anhand des _minimum_- und _maximum_-Knoten konvertiert und an den Server abgeschickt.
 
 ````json
 ...
-{
-	"inject_mode": "range",
-	"minimum": 0,
-	"maximum": 255,
-	"prefix": "",
-	"suffix": ""
-}
+"value_name": "value",
+"value_type": "integer",
+"command_type":"set",
+"reading":"bri",
+"cases": [
+	{
+		"inject_mode": "range",
+		"minimum": 0,
+		"maximum": 254,
+		"prefix": "",
+		"suffix": ""
+	}
+]
 ...
 ````
 
 #### from_to
 
-...
-
+Bei diesem Modus wird zur Übersetzung aus dem conex.io-Datenformat die Genauigkeit reduziert, in dem die Intervalle einzeln durch die _from_- und _to_-Knoten definiert sind mit dem entsprechenden Wert im _parameter_-Knoten. Abschließend wird der Befehl analog der anderen Modi zusammengebaut und abgeschickt.
 
 ````json
 ...
@@ -370,4 +375,15 @@ Bei diesem Modus wird anhand einer zugewiesen Funktion ein conex.io-Gerät verä
 			"parameter": "dim06%"
 		},
 ...
+		{
+			"from": 94,
+			"to": 100,
+			"parameter": "dim100%"
+		},
 ````
+
+Bei diesem Beispiel wird folgender Befehl erzeugt, wenn die Lampe auf 94% Helligkeit gestellt werden soll:
+
+```
+set FS20_Lampe dim100%
+```
