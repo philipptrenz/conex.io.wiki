@@ -234,12 +234,12 @@ Saturation:
 
 #### direct
 
-Text
+Bei diesem Modus wird der Wert genau einem Wert, welcher im Knoten "value" festgelegt ist und dem regulären Ausdruck entspricht im Knoten "regex", zugeordnet. 
 
 ````json
 ...
 {
-"extract_mode": "direct",
+	"extract_mode": "direct",
 	"value": true,
 	"regex": [
 		"on",
@@ -249,6 +249,11 @@ Text
 ...
 ````
 
+Bei diesem Beispiel muss für eine erfolgreiche Auslesung des Werts der Inhalt des Knotens _STATE_ zum Beispiel so aussehen:
+
+```
+"STATE": "dim75%"
+```
 
 #### range
 
@@ -257,7 +262,7 @@ Text
 ````json
 ...
 {
-"extract_mode": "range",
+	"extract_mode": "range",
 	"minimum": 0,
 	"maximum": 100,
 	"regex": "dim([0-9]{1,2}|100)%"
