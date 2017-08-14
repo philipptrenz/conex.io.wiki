@@ -56,7 +56,25 @@ Bei diesem Beispiel muss für eine erfolgreiche Funktionszuordnung der Inhalt de
 
 #### one_of
 
+Text
+
+````json
 ...
+"requirements": [
+					{
+						"mode": "one_of",
+						"key_path": "Attributes/subType",
+						"attributes": [
+							"switch",
+							"dimmer",
+							"ctdimmer",
+							"colordimmer",
+							"extcolordimmer"
+						]
+					}
+				],
+...
+````
 
 
 ### Extraction Modes
