@@ -1,6 +1,8 @@
 # Erklärung
 
-Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description. Folgende können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. Zusätzlich musste wegen verschiedener Wertebereiche bei gleicher Funktionalität ein einheitliches Datenformat definiert werden. Aus diesem Grund wurde eine dynamische Struktur in _JSON_ entwickelt, um die verschiedenen FHEM-Module zu unterstützen. Die Sprache _JSON_ wurde ausgewählt, weil diese für Menschen einfach zu lesen/schreiben ist und diese bereits in FHEM verwendet wird.
+Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description. Folgende können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. 
+
+Zusätzlich musste wegen verschiedener Wertebereiche bei gleicher Funktionalität ein einheitliches Datenformat definiert werden. Aus diesem Grund wurde eine dynamische Struktur in _JSON_ entwickelt, um die verschiedenen FHEM-Module zu unterstützen. Die Sprache _JSON_ wurde ausgewählt, weil diese für Menschen einfach zu lesen/schreiben ist und diese bereits in FHEM verwendet wird.
 
 ## Problematik
 
