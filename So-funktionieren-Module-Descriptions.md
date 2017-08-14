@@ -252,14 +252,20 @@ Bei diesem Modus wird der Wert genau einem Wert, welcher im Knoten "value" festg
 Bei diesem Beispiel muss für eine erfolgreiche Auslesung des Werts der Inhalt des Knotens _STATE_ zum Beispiel so aussehen:
 
 ```
+"STATE": "on"
+```
+oder
+```
 "STATE": "dim75%"
 ```
 
 #### range
 
-Text
+Bei diesem Modus wird der Wert in Bezug auf den durch _minimum_- und _maximum_-Knoten festgelegten Wertebreich ausgelesen. Zusätzlich wird der Wert aus dem _key_path_-Knoten durch den regulären Ausdruck extrahiert und anhand des Wertebereichs konvertiert.
 
 ````json
+...
+"key_path": "Readings/state/Value",
 ...
 {
 	"extract_mode": "range",
@@ -272,7 +278,7 @@ Text
 
 #### constraint
 
-Text
+Dieser Modus ist eine Erweiterung des _range_-Mode und dient zur Auslesung des Minimum und Maximum der Dimmer-Funktion. Hierfür wird der Extraction Mode _direct_ verwendet und als Einschränkung _max_ bzw. _min_ gesetzt.
 
 ````json
 ...
@@ -281,6 +287,13 @@ Text
 	"constraint": "min",
 	"regex": [
 		"off"
+	]
+},
+{
+"extract_mode": "direct",
+	"constraint": "max",
+	"regex": [
+		"on"
 	]
 }
 ...
