@@ -6,7 +6,7 @@ Zusätzlich musste wegen verschiedener Wertebereiche bei gleicher Funktionalitä
 
 ## Problematik
 
-In diesem Beispiel wird die Problematik verschiedener Wertebereiche bei der Dimm-Funktion zwischen FS20 und Philips Hue verglichen. Bei FS20 wird der Wert in 6% Intervallen erhöht, wobei Philips Hue einen Helligkeitswert von 0-254 setzen kann.
+In diesem Beispiel werden die verschiedenen Wertebereiche der Dimm-Funktion zwischen FS20 und Philips Hue aufgezeigt. Bei FS20 wird der Wert in 6% Intervallen Schritten erhöht, wobei Philips Hue einen Helligkeitswert von 0-254 setzen kann.
 
 FS20:
 
