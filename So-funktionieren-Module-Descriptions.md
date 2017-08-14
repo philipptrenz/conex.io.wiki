@@ -130,11 +130,7 @@ Im "key_path"-Knoten befindet sich der Pfad zur Auslesung der Gruppen. Zusätzli
 
 ### functions
 
-Aktuell unterstützte Funktionalitäten:
-
-* OnOff
-* Dimmer
-* Color-Dimmer
+Der "functions"-Bereich wird in "set" zur Auslesung und Konvertierung und "get" zur Erstellung eines FHEM-Befehls unterteilt. Diese werden anhand der jeweiligen "function_id" identifiziert und zugewiesen.
 
 ## Mapping Modes
 
