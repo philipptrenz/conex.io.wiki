@@ -243,13 +243,12 @@ Text
 ````json
 ...
 {
-"extract_mode": "direct",
+	"extract_mode": "direct",
 	"constraint": "min",
 	"regex": [
 		"off"
 	]
 }
-
 ...
 ````
 
@@ -263,10 +262,55 @@ Text
 
 ...
 
+
+````json
+...
+{
+"inject_mode": "direct",
+	"value": true,
+	"parameter": "on"
+}
+...
+````
+
 #### range
 
 ...
 
+
+````json
+...
+{
+	"inject_mode": "range",
+	"minimum": 0,
+	"maximum": 255,
+	"prefix": "",
+	"suffix": ""
+}
+...
+````
+
 #### from_to
 
 ...
+
+
+````json
+...
+{
+	"inject_mode": "from_to",
+	"minimum": 0,
+	"maximum": 100,
+	"mapping": [
+		{
+			"from": 0,
+			"to": 0,
+			"parameter": "off"
+		},
+		{
+			"from": 1,
+			"to": 6,
+			"parameter": "dim06%"
+		},
+...
+````
