@@ -199,7 +199,9 @@ Text
 
 ### Extraction Modes
 
-...
+* direct
+* range
+* constraint
 
 #### direct
 
@@ -209,13 +211,15 @@ Text
 
 ...
 
-#### contraint
+#### constraint
 
 ...
 
 ### Injection Modes
 
-...
+* direct
+* range
+* from_to
 
 ####  direct
 
