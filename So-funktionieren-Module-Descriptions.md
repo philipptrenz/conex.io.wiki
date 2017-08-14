@@ -218,7 +218,7 @@ Die Extraction Modes dienen dem Auslesen und Konvertierung der Werte aus FHEM in
 * minimum: 0
 * maximum: 255
 
-##### ColorDimmer(Erbt von Dimmer)
+##### ColorDimmer (Erbt von Dimmer)
 
 Hue:
 * Beschreibung: Color value in degrees
