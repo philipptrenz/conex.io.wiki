@@ -205,15 +205,53 @@ Text
 
 #### direct
 
+Text
+
+````json
 ...
+{
+"extract_mode": "direct",
+	"value": true,
+	"regex": [
+		"on",
+		"dim([0-9]{1,2}|100)%"
+	]
+}
+...
+````
+
 
 #### range
 
+Text
+
+````json
 ...
+{
+"extract_mode": "range",
+	"minimum": 0,
+	"maximum": 100,
+	"regex": "dim([0-9]{1,2}|100)%"
+}
+...
+````
 
 #### constraint
 
+Text
+
+````json
 ...
+{
+"extract_mode": "direct",
+	"constraint": "min",
+	"regex": [
+		"off"
+	]
+}
+
+...
+````
 
 ### Injection Modes
 
