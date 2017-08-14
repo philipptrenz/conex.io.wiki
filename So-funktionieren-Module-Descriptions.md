@@ -301,24 +301,31 @@ Dieser Modus ist eine Erweiterung des _range_-Mode und dient zur Auslesung des M
 
 ### Injection Modes
 
+Die Injection Modes dienen dem Zusammenbau eines FHEM konformen Befehls. Hierfür stehen drei Modi zur Verfügung:
+
 * direct
 * range
 * from_to
 
 ####  direct
 
-...
-
+..
+Bei diesem Modus wird der Wert genau einem Wert, welcher im Knoten "value" festgelegt ist und dem regulären Ausdruck entspricht im Knoten "regex", zugeordnet. 
 
 ````json
 ...
 {
-"inject_mode": "direct",
+	"inject_mode": "direct",
 	"value": true,
 	"parameter": "on"
 }
 ...
 ````
+
+
+```
+set FS20_Lampe on
+```
 
 #### range
 
