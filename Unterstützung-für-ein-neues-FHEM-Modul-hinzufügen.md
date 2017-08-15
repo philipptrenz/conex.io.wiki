@@ -124,3 +124,119 @@ FS20 Module Description
 	}
 }
 ````
+
+## Neue cul_hm Module Description
+
+````json
+{
+	"information": 
+	{
+		"filename": "cul_hm.json",
+		"description": "Mapping instructions for the FHEM module CUL_HM",
+		"author": "Philipp Trenz, Benjamin Brausse",
+		"last_edited": "2017-08-08"
+	},
+	"device_id": 
+	{
+		"key_path": "Name"
+	},
+	"type_id": 
+	{
+		"key_path": "Internals/TYPE"
+	},
+	"rooms": 
+	{
+		"key_path": "Attributes/room",
+		"delimiters": ","
+	},
+	"groups": 
+	{
+		"key_path": "Attributes/group",
+		"delimiters": ","
+	},
+	"functions": 
+	{
+		"get": 
+		[
+			{
+				"function_id": "OnOff",
+				"requirements": 
+				[
+					{
+						"mode": "contains_all",
+						"key_path": "PossibleSets",
+						"attributes": 
+						[
+							"on:noArg",
+							"off:noArg"
+						],
+						"delimiters": " "
+					}
+				],
+				"properties": 
+				[
+					{
+						"value_name": "isOn",
+						"value_type": "boolean",
+						"default": false,
+						"key_path": "Readings/state/Value",
+						"cases": 
+						[
+							{
+								"extract_mode": "direct",
+								"value": true,
+								"regex": 
+								[
+									"on"
+								]
+							},
+							{
+								"extract_mode": "direct",
+								"value": false,
+								"regex": 
+								[
+									"off"
+								]
+							}
+						]
+					},
+					{
+						"value_name": "timestamp",
+						"value_type": "date-time",
+						"key_path": "Readings/state/Time",
+						"format": "yyyy-MM-dd HH:mm:ss"
+					}
+				]
+			}
+		],
+		"set": 
+		[
+			{
+				"function_id": "OnOff",
+				"properties": 
+				[
+					{
+						"value_name": "isOn",
+						"value_type": "boolean",
+						"command_type": "set",
+						"reading": "",
+						"cases": 
+						[
+							{
+								"inject_mode": "direct",
+								"value": true,
+								"parameter": "on"
+							},
+							{
+								"inject_mode": "direct",
+								"value": false,
+								"parameter": "off"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}
+````
