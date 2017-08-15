@@ -53,49 +53,49 @@ FS20 Module Description
 	"functions": {
 		"get": [
 			{
-				"function_id": "OnOff",
-				"requirements": [
-					{
-						"mode": "contains_all",
-						"key_path": "PossibleSets",
-						"attributes": [
-							"on",
-							"off"
-						],
-						"delimiters": " "
-					}
-				],
-				"properties": [
-					{
-						"value_name": "isOn",
-						"value_type": "boolean",
-						"default": false,
-						"key_path": "Readings/state/Value",
-						"cases": [
-							{
-								"extract_mode": "direct",
-								"value": true,
-								"regex": [
-									"on",
-									"dim([0-9]{1,2}|100)%"
-								]
-							},
-							{
-								"extract_mode": "direct",
-								"value": false,
-								"regex": [
-									"off"
-								]
-							}
-						]
-					},
-					{
-						"value_name": "timestamp",
-						"value_type": "date-time",
-						"key_path": "Readings/state/Time",
-						"format": "yyyy-MM-dd HH:mm:ss"
-					}
-				]
+			    "function_id": "OnOff",
+			    "requirements": [
+				{
+					"mode": "contains_all",
+					"key_path": "PossibleSets",
+					"attributes": [
+						"on",
+						"off"
+					],
+					"delimiters": " "
+				}
+			    ],
+			    "properties": [
+				{
+					"value_name": "isOn",
+					"value_type": "boolean",
+					"default": false,
+					"key_path": "Readings/state/Value",
+					"cases": [
+						{
+							"extract_mode": "direct",
+							"value": true,
+							"regex": [
+								"on",
+								"dim([0-9]{1,2}|100)%"
+							]
+						},
+						{
+							"extract_mode": "direct",
+							"value": false,
+							"regex": [
+								"off"
+							]
+						}
+					]
+				},
+				{
+					"value_name": "timestamp",
+					"value_type": "date-time",
+					"key_path": "Readings/state/Time",
+					"format": "yyyy-MM-dd HH:mm:ss"
+				}
+			    ]
 			}
 		],
 		"set": [
