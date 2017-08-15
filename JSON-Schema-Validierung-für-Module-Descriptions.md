@@ -4,22 +4,14 @@ Es wurde eine JSON-Syntax zur Verarbeitung der Information in den Modul Descript
 
 JSON Schema wird verwendet zur Validierung der Struktur und deren Inhalte. Es handelt sich hierbei um eine kontextfreie Grammatik mit der ähnlichen Funktionalität eines regulären Ausdrucks.
 
-## Definition
-
-* kontextfreie Grammatik
-
 ## Verwendungszweck
 
-* Validierung der Information, richtiges Dateiformat
-
-## Struktur
-
-* Beispiele
-* $ref
-* $id
-* Vererbung
+Aktuell wird JSON Schema zur Überprüfung der Modul Descriptions verwendet nach der Erstellung einer neuen Datei, um mögliche Fehler festzustellen in der Formatierung und/oder dem Format.
 
 ## Ausblick
+
+In Zukunft ist ein Editor geplant basierend auf der JSON Schema Datei, welcher bei der Erstellung einer neuen Modul Description verwendet wird.
+
 
 * Editor/Neue Datei
 * Programme/Werkzeuge
