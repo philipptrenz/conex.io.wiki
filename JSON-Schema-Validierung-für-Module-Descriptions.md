@@ -1,30 +1,30 @@
-Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereiche der FHEM-Module und deren Verknüpfung mit den Funktionalitäten der conex.io API. Hierfür wurde eine JSON-Syntax zur Verarbeitung der Information entwickelt. Zur Überprüfung der Informationen auf Richtigkeit in den Dateien und das Vermeiden von Fehlereingaben wurde eine kontextfreie Grammatik mit JSON Schema entwickelt. 
+Es wurde eine JSON-Syntax zur Verarbeitung der Information in den Modul Descriptions entwickelt, welche zur Überprüfung der Informationen auf Richtigkeit und das Vermeiden von Fehlereingaben ausgelegt ist.
 
-## JSON Schema
+# JSON Schema
 
 JSON Schema wird verwendet zur Validierung der Struktur und deren Inhalte. Es handelt sich hierbei um eine kontextfreie Grammatik mit der ähnlichen Funktionalität eines regulären Ausdrucks.
 
-### Definition
+## Definition
 
 * kontextfreie Grammatik
 
-### Verwendungszweck
+## Verwendungszweck
 
 * Validierung der Information, richtiges Dateiformat
 
-### Struktur
+## Struktur
 
 * Beispiele
 * $ref
 * $id
 * Vererbung
 
-### Workflow
+## Ausblick
 
 * Editor/Neue Datei
 * Programme/Werkzeuge
 
-### Probleme
+## Probleme
 
 * Vererbung
 * Allof/oneof
