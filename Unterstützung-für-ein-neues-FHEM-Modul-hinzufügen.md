@@ -183,20 +183,20 @@ FS20 Module Description
 						"cases": 
 						[
 							{
-								"extract_mode": "direct",
-								"value": true,
-								"regex": 
-								[
-								    "on"
-								]
+							    "extract_mode": "direct",
+							    "value": true,
+							    "regex": 
+							    [
+							        "on"
+							    ]
 							},
 							{
-								"extract_mode": "direct",
-								"value": false,
-								"regex": 
-								[
-								    "off"
-								]
+							    "extract_mode": "direct",
+							    "value": false,
+							    "regex": 
+							    [
+							        "off"
+							    ]
 							}
 						]
 					},
