@@ -71,19 +71,19 @@ FS20 Module Description
 					"key_path": "Readings/state/Value",
 					"cases": [
 						{
-							"extract_mode": "direct",
-							"value": true,
-							"regex": [
-							    "on",
-							    "dim([0-9]{1,2}|100)%"
-							]
+						    "extract_mode": "direct",
+						    "value": true,
+						    "regex": [
+						        "on",
+						        "dim([0-9]{1,2}|100)%"
+						    ]
 						},
 						{
-							"extract_mode": "direct",
-							"value": false,
-							"regex": [
-								"off"
-							]
+						    "extract_mode": "direct",
+						    "value": false,
+						    "regex": [
+						        "off"
+						    ]
 						}
 					]
 				},
@@ -107,14 +107,14 @@ FS20 Module Description
 					"reading":"",
 					"cases": [
 						{
-							"inject_mode": "direct",
-							"value": true,
-							"parameter": "on"
+						    "inject_mode": "direct",
+						    "value": true,
+						    "parameter": "on"
 						},
 						{
-							"inject_mode": "direct",
-							"value": false,
-							"parameter": "off"
+						    "inject_mode": "direct",
+						    "value": false,
+						    "parameter": "off"
 						}
 					]
 				}
