@@ -187,7 +187,7 @@ FS20 Module Description
 								"value": true,
 								"regex": 
 								[
-									"on"
+								    "on"
 								]
 							},
 							{
@@ -195,7 +195,7 @@ FS20 Module Description
 								"value": false,
 								"regex": 
 								[
-									"off"
+								    "off"
 								]
 							}
 						]
@@ -223,14 +223,14 @@ FS20 Module Description
 						"cases": 
 						[
 							{
-								"inject_mode": "direct",
-								"value": true,
-								"parameter": "on"
+							    "inject_mode": "direct",
+							    "value": true,
+							    "parameter": "on"
 							},
 							{
-								"inject_mode": "direct",
-								"value": false,
-								"parameter": "off"
+							    "inject_mode": "direct",
+							    "value": false,
+							    "parameter": "off"
 							}
 						]
 					}
