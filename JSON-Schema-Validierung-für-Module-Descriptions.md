@@ -18,8 +18,3 @@ In Zukunft ist ein Editor geplant basierend auf der JSON Schema Datei, welcher b
 Editor:
 ![Editor](http://epvpimg.com/HBpLcab.png)
 
-## Probleme
-
-* Vererbung
-* Allof/oneof
-
