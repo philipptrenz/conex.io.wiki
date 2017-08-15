@@ -125,6 +125,19 @@ FS20 Module Description
 }
 ````
 
+## Prozess
+
+Jeden einzelnen Knoten überprüfen und bei Unterschieden in der Module Description ändern. Dies führt zur Änderungen von folgenden Knoten:
+
+* information/filename
+* information/description
+* information/author
+* information/last_edited
+* functions/get/requirements/attributes
+* functions/get/properties/cases/regex
+
+Datei unter _filename_ abspeichern und zu den bereits bestehenden Module-Descriptions hinzufügen. Nun kann die Funktionalität OnOff mit eQ-3 HomeMatic Gerät genutzt werden.
+
 ## Neue cul_hm Module Description
 
 ````json
