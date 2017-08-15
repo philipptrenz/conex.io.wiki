@@ -76,8 +76,8 @@ FS20 Module Description
 							"extract_mode": "direct",
 							"value": true,
 							"regex": [
-								"on",
-								"dim([0-9]{1,2}|100)%"
+							    "on",
+							    "dim([0-9]{1,2}|100)%"
 							]
 						},
 						{
