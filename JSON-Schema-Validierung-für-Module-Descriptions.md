@@ -12,9 +12,11 @@ Aktuell wird JSON Schema zur Überprüfung der Modul Descriptions verwendet nach
 
 In Zukunft ist ein Editor geplant basierend auf der JSON Schema Datei, welcher bei der Erstellung einer neuen Modul Description verwendet wird.
 
+Validierung:
+![Validierung](http://epvpimg.com/2lpMdab.png)
 
-* Editor/Neue Datei
-* Programme/Werkzeuge
+Editor:
+![Editor](http://epvpimg.com/HBpLcab.png)
 
 ## Probleme
 
