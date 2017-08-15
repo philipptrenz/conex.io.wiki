@@ -100,27 +100,27 @@ FS20 Module Description
 		],
 		"set": [
 			{
-				"function_id": "OnOff",
-				"properties": [
-					{
-						"value_name": "isOn",
-						"value_type": "boolean",
-						"command_type":"set",
-						"reading":"",
-						"cases": [
-							{
-								"inject_mode": "direct",
-								"value": true,
-								"parameter": "on"
-							},
-							{
-								"inject_mode": "direct",
-								"value": false,
-								"parameter": "off"
-							}
-						]
-					}
-				]
+			    "function_id": "OnOff",
+			    "properties": [
+				{
+					"value_name": "isOn",
+					"value_type": "boolean",
+					"command_type":"set",
+					"reading":"",
+					"cases": [
+						{
+							"inject_mode": "direct",
+							"value": true,
+							"parameter": "on"
+						},
+						{
+							"inject_mode": "direct",
+							"value": false,
+							"parameter": "off"
+						}
+					]
+				}
+			    ]
 			}
 		]
 	}
