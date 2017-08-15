@@ -24,7 +24,7 @@ Die Struktur der Modul Descriptions wird durch das von uns erstellte Schema besc
 * groups
 * functions
 
-![Beispiel FS20-Gerät-->conex.io-Gerät](http://epvpimg.com/xax8eab.png)
+![Module Description Aufbau](http://epvpimg.com/xax8eab.png)
 
 
 ### information
