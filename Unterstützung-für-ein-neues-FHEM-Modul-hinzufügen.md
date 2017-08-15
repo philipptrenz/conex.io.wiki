@@ -2,8 +2,7 @@ Zur Erstellung einer neuen Module Description wird am besten eine bereits existi
 
 jsonlist 2 Ausgabe eines cul_hm-Geräts:
 
-Code
-
+````json
 {
       "device_id": "HM_Lampe",
       "type_id": "cul_hm",
@@ -22,3 +21,4 @@ Code
         }
       ]
     }
+````
