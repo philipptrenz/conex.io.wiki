@@ -1,3 +1,5 @@
+Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereiche der FHEM-Module und deren Verknüpfung mit den Funktionalitäten der conex.io API.
+
 # Erklärung
 
 Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description. Folgende können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. 
