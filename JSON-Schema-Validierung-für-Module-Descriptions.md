@@ -1,12 +1,10 @@
-# JSON Schema Validierung für Modul Descriptions
-
 Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereiche der FHEM-Module und deren Verknüpfung mit den Funktionalitäten der conex.io API. Hierfür wurde eine JSON-Syntax zur Verarbeitung der Information entwickelt. Zur Überprüfung der Informationen auf Richtigkeit in den Dateien und das Vermeiden von Fehlereingaben wurde eine kontextfreie Grammatik mit JSON Schema entwickelt. 
 
-## JSON
+# JSON
 
 JSON wird zum Speichern von herstellerspezifischen Modulbeschreibungen verwendet in einer einfach lesbaren Form.
 
-### Struktur
+## Struktur
 
 Jede Beschreibung ist wie folgt aufgebaut:
 * information
@@ -16,20 +14,20 @@ Jede Beschreibung ist wie folgt aufgebaut:
 * groups
 * functions
 
-### Verwendungszweck
+## Verwendungszweck
 
-### Modularer Ansatz
+## Modularer Ansatz
 
 * Eine Modulbeschreibung pro Hersteller
 * Einfache Erweiterbarkeit
 
-### Erweiterbarkeit
+## Erweiterbarkeit
 
 * Neue Module für neue Hersteller
 
-### Mapping Modes
+## Mapping Modes
 
-#### one_of
+### one_of
 
 Beispiel: **huedevice.json**
 ```json
