@@ -7,7 +7,7 @@ u.a. bisher implementierte Funktionalitäten nennen & beschreiben (OnOff, Dimmer
 Der API-Layer ist eine Webschnittstelle zur Kommunikation mit Anwendungen (wie z.B. FrontEnds, Sprachassistenten oder Apps), nimmt Befehle zur Statusänderung für Geräte entgegen und liefert Werte des Hausautomatisierungsservers an eine anfragende Applikation.
 # Mapping-Layer
 Der Mapping-Layer führt Anfragen des API-Layers aus, liest Daten aus dem Hausautomatisierungsserver aus, konvertiert Werte nach Systemkonvention und führt Statusänderungen an Geräten am Hausautomatisierungsserver aus.
-## FHEM-Befehlsgenerierung
+## FHEM-Befehlsgenerierung (GET)
 Anahnd des FHEM-Befehls jsonlist2 werden die Gerätedaten aus dem Datensatz von FHEM mittels dem JsonParser ausgelesen. Die ausgelesenen Geräte werden im DeviceMapper separiert. Für jedes Gerät werden erste Informationen ausgelesen und es wird jeweils ein Geräte-Objekt mit den extrahierten Informationen erstellt. Die FHEM-Gerätefunktionalitäten werden gesondert im FunctionMapper interpretiert und auf die unterstützten Funktionen der conex.io abgebildet. Die Funktionswerte werden anhand der Module Description auf ein einheitliches Format konvertiert.
-## FHEM-Geräteabstraktion
+## FHEM-Geräteabstraktion (SET)
 
