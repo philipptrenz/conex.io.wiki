@@ -1,8 +1,16 @@
-
 ![Übersicht](http://epvpimg.com/0ntDgab.png)
 
 # API-Layer
 Der API-Layer ist eine Webschnittstelle zur Kommunikation mit Anwendungen (wie z.B. FrontEnds, Sprachassistenten oder Apps), nimmt Befehle zur Statusänderung für Geräte entgegen und liefert Werte des Hausautomatisierungsservers an eine anfragende Applikation.
+Die API stellt folgende Endpunkte zur Verfügung:
+
+POST /devices - Liste von Geräte-Objekten (siehe Device.class)
+POST /rooms - String-Array von room_Ids
+POST /groups - String-Array von group_Ids
+POST /functions - String-Array von function_Ids
+
+PATCH /devices - Führe eine Statusänderung / Funktionsänderung an Geräten durch
+
 # Mapping-Layer
 Der Mapping-Layer führt Anfragen des API-Layers aus, liest Daten aus dem Hausautomatisierungsserver aus, konvertiert Werte nach Systemkonvention und führt Statusänderungen an Geräten am Hausautomatisierungsserver aus.
 ## FHEM-Befehlsgenerierung (GET)
