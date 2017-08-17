@@ -73,6 +73,4 @@ Das Systemdesign von conex.io ist dynamisch ausgelegt, sodass weitere Funktional
 
 [[Hinzufügen einer neuen Funktion zur API]]
 
-## Glossar
-
-(TODO)
+## [[Glossar]]
