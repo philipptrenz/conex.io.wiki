@@ -1,5 +1,5 @@
 | Begriff | Erläuterung|
-| ------------- |:-------------:|
+| ------------- |-------------|
 | API-Layer | Der API-Layer ist eine Webschnittstelle zur Kommunikation mit Anwendungen. Diese Ebene soll Werte des smHAS an eine anfragende Applikation weiterleiten. Darüber hinaus soll diese aber auch Änderungsbefehle der Applikation für an den Mapping Layer annehmen. |
 | FHEM Module Descriptions | Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereiche der FHEM-Module und deren Verknüpfung mit den Funktionalitäten der conex.io API. Hierfür wurde eine JSON-Syntax zur Verarbeitung der Information entwickelt. |
 | FHEMWEB | Standardwebfrontend von FHEM; implemtiert einen Webserver |
