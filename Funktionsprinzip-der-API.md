@@ -1,5 +1,3 @@
-# Funktionsprinzip der API
-
 Der API liegt das Programmierparadigma REST (engl. Representational State Transfer) zu Grunde. REST bezeichnet Prinzipien für das Design von Web Services, die darauf abzielen wie Systemressourcen über HTTP erreicht und verändert werden. Die wesentlichen Prinzipien für RESTful Services sind:
 * Nutzung von expliziten HTTP Methoden
 * Be Stateless (Zustandslosigkeit)
