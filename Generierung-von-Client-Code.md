@@ -1,6 +1,12 @@
-Über das Framework Swagger lässt sich anhand der API-Spezifikationen der yaml-Datei des Swagger Editors über das Modul Swagger-Codegen serverside und clientside Code in über 40 Entwicklungssprachen generieren. Im folgenden wird die Generierung von Clientside Code für z.B. Endgeräteanwendungen beschrieben.
+Anhand der API-Spezifikationen lässt sich Clientside Code in über 40 Entwicklungssprachen generieren. Der Prozess einer Clientside Code-Generierung setzt sich aus folgenden Arbeitsschritten zusammen:
+* Erstellen bzw. Öffnen der API-Spezifikation im Swagger Editor
+* Auswahl von Clientside Code
+* Swagger-Codegen Code-Generierung
+* Einbindung in Applikation
 
-In der Datei `src/main/resources/api-spec.yaml` befindet sich die API-Spezifikation, welche mit dem [Swagger Editor](http://editor.swagger.io) erstellt wurde. 
+In der Datei `src/main/resources/api-spec.yaml` befindet sich die API-Spezifikation, welche mit dem [Swagger Editor](http://editor.swagger.io) erstellt wurde.
+
+![Clientside Codegenerierung](http://i.epvpimg.com/K8TFgab.png)
 
 ## Öffnen der API-Spezifikation im Swagger Editor
 
@@ -15,4 +21,8 @@ In der Datei `src/main/resources/api-spec.yaml` befindet sich die API-Spezifikat
 
 ![Code-Generierung im Swagger Editor](http://i.epvpimg.com/DWvJfab.png)
 
-Die Clientside Code-Generierung deckt in keinem Fall eine vollfunktionsfähige Client-Anwendung. Es werden lediglich Anbindungen und Funktionen für weitere Entwicklungsschritte erstellt.
+Eine Beispiel Client-Generierung auf php-Basis generiert unter Anderem die API-Anbindung, das Ansteuern der API-Endpunkte als auch alle in der API-Spezifikation definierten API-Funktionalitäten.
+
+Ein Beispiel der Code-Generierung von der Ansteuerung der Endpunkte im php-Client:
+
+![Php - Codegen (Endpunkte Ansprechen)](http://i.epvpimg.com/xOxgcab.png)
