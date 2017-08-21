@@ -1,6 +1,6 @@
-# Prozess
+# Module Description Workflow
 
-Alle Informationen werden zum Start der Software aus FEHM ausgelesen und Anhand der dafür vorliegenden Modul Description interpretiert. Folgende Schritte werden dafür durchlaufen:
+Der Module Description Workflow dient zur Prozessdarstellung, wie Informationen aus FHEM ausgelesen werden und Mittels der Module Descriptions in das conex.io System übertragen werden. Hierfür werden folgende Schritte durchlaufen, um die Geräte innerhalb FHEM in unserem System Anhand ihrer Funktionen zu abstrahieren:
 
 1. Informationen werden aus "jsonlist2" ausgelesen
 2. Anwendung der Interpratationsvorschriften für die von FHEM gelieferten Werte
