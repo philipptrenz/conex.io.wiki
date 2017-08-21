@@ -23,6 +23,6 @@ In der Datei `src/main/resources/api-spec.yaml` befindet sich die API-Spezifikat
 
 Eine Beispiel Client-Generierung auf php-Basis generiert unter Anderem die API-Anbindung, das Ansteuern der API-Endpunkte als auch alle in der API-Spezifikation definierten API-Funktionalitäten.
 
-Ein Beispiel der Code-Generierung von der Ansteuerung der Endpunkte im php-Client:
+Ein Beispiel von Code-Generierung zum Ansteuern der Endpunkte im php-Client:
 
 ![Php - Codegen (Endpunkte Ansprechen)](http://i.epvpimg.com/xOxgcab.png)
