@@ -1,3 +1,4 @@
-* Geht Websocket-Verbindung zwischen FHEM und conex.io verloren, erreichen conex.io keine Geräte-Updates von FHEM mehr. Hier sollte bei fehlschlagender Verbindung ein Neuverbinden versucht werden
-* Der FHEMConnector unterstützt nicht das in FHEM-Sicherheitsfeature "csrfToken", ein Workaround ist in den Anleitungen vermerkt.
-* Wurden nach FHEM-Start Geräte noch nicht geschalten, kann es vorkommen, dass die Readingswerte unbestimmt sind. Damit kann die Anwendung bisher noch nicht umgehen.
+* Geht die Websocket-Verbindung zwischen FHEM und conex.io verloren, erreichen conex.io keine Geräte-Updates von FHEM mehr, wodurch der Datenbestand von conex.io nicht mehr identisch zu FHEM ist. Hier sollte bei fehlschlagender Verbindung ein neuer Verbindungsaufbau der Websocket-Verbindung versucht werden
+* "FHEM hat mit der Version 5.8 eine Sicherheitsmaßnahme scharfgeschaltet, den csrfToken. [...] Dieses Feature erhöht die Sicherheit, führt aber dazu, dass man nicht mehr mit einem einfachen http Link auf das FHEMWEB zugreifen kann." ([FHEM-Wiki](https://wiki.fhem.de/wiki/CsrfToken-HowTo))
+Dieses Sicherheitsfeature wurde noch nicht in den FHEMConnector in conex.io integriert, daher muss wie in der Installationsanleitung erläutert dieses Feature in FHEM deaktiviert werden.
+* Wurden nach FHEM-Start Geräte noch nicht geschalten, kann es vorkommen, dass die Readingswerte unbestimmt sind. Damit kann conex.io bisher noch nicht umgehen. Hierfür muss die Funktionalität des Mapping Layers um nicht initialisierten FHEM-Readings erweitert werden.
