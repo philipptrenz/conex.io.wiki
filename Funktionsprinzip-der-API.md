@@ -110,7 +110,5 @@ Hierfür gibt es zwei Möglichkeiten: Die Generierung mittels der IDE oder über
 * führe ein `mvn build` oder `mvn compile` aus
 * Die Funktionen werden im Verzeichnis `src/main/java/io/swagger/model` generiert.
 
-In jedem Fall muss Maven installiert sein!
-
 Erfolgreiche Ausgabe des `swagger-codegen-maven-plugin`:
 ![Swagger-Codegen Ausgabe](http://i.epvpimg.com/K80Vdab.png)
