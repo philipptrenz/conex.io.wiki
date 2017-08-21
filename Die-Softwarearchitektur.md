@@ -24,7 +24,7 @@ Für Design, Implementierung, Dokumentation und Tests der Schnittstelle wurden u
 * _Spring_ ist ein Java-Framework zur Implementierung von REST-Schnittstellen
 * _JUnit_ dient zum Testen der API-Controller und des Mapping-Layers
   
-Das Design der API werden in dem Werkzeug _Swagger Editor_ definiert. Mit der Beschreibungssprache _YAML_ werden der Aufbau der Schnittstelle, deren Endpunkte und die akzeptierten JSON-Objekte modelliert.
+Nach dem Entwurf des Designs der API wurde mit Hilfe des Werkzeugs _Swagger Editor_ festgehalten. Dies geschieht mit der Beschreibungssprache _YAML_, womit Aufbau der Schnittstelle, deren Endpunkte und die akzeptierten JSON-Objekte festgehalten werden. Durch diese maschinenlesbare Definition der API  ist eine Weiterverarbeitung der Informationen mit Softwaretools möglich, wie zur Code-Generierung.
 
 Folgende Endpunkte wurden definiert:
 
