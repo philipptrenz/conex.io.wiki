@@ -94,7 +94,7 @@ Im Beispiel besitzt die Funktion ColorDimmer nun folgende Werte: `saturation` un
 
 ![Übersicht (Spezifikation zu API-Code)](http://i.epvpimg.com/QYoddab.png)
 
-Sobald die oben beschriebenen Spezifikationen in der yaml-Datei eingepflegt wurden, kann mittels dem swagger-codegen das Funktionsobjekt in der benötigten Entwicklungssprache generiert werden.
+Sobald die oben beschriebenen API-Spezifikationen über den Swagger Editor eingepflegt wurden, kann mittels dem swagger-codegen die API-Funktionalität als serverside Code im Anwendungsverzeichnis der conex.io generiert werden. Die hiermit erstellten Funktionen werden für die Abstraktion von FHEM-Modulen genutzt.
 Hierfür gibt es zwei Möglichkeiten: Die Generierung mittels der IDE oder über die Kommandozeile.
 
 **Ansteuerung des `swagger-codegen-maven-plugin` über die IDE:**
