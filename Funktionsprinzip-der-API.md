@@ -2,9 +2,9 @@ Der API liegt das Programmierparadigma REST (engl. Representational State Transf
 * Nutzung von expliziten HTTP Methoden
 * Be Stateless (Zustandslosigkeit)
 * Verwendung von Verzeichnis-strukturierten URIs
-* Transfer von XML, JSON, oder Beiden.
+* Transfer mittels XML, JSON, oder Beiden.
 
-Die API erfüllt die Prinzipien der Zustandslosigkeit und des einheitlichen Ressourcentransfers mittels JSON. Dadurch unterliegt die API lediglich einer RESTlike Prägung.
+Die API erfüllt die Prinzipien der Zustandslosigkeit und des Transfers mittels JSON. Dadurch unterliegt die API lediglich einer RESTlike Prägung. Die Bezeichnung RESTlike beschreibt eine Anlehnung an die REST-Prinzipien. Es müssen jedoch nicht alle Prinzipien erfüllt sein. Quelle: [RESTful Prinzipien](https://www.mittwald.de/blog/webentwicklung-design/webentwicklung/restful-webservices-1-was-ist-das-uberhaupt)
 
 **Folgende Endpunkte wurden definiert:**
 ```
@@ -64,12 +64,14 @@ Für den Endpunkt `PATCH /devices`, also eine Anfrage zur Statusänderung an Ger
 }
 ```
 
-## Design API:
-Das Design der API wurde mittels des Frameworks Swagger erstellt. Swagger bietet neben seinem Editor für die Erstellung und Pflege einer API auch noch Erweiterungen wie das swagger-codegen oder auch die Swagger UI. Anhand einer yaml-Datei lassen sich Kernelemente, Endpunkte und Spezifikation einer API beschreiben. Mit dieser Beschreibung nach Open-API-Spezifikation ist es möglich über die Swagger UI auch eine interaktive Dokumentation als Webinterface zu generieren.
-Über das `swagger-codegen` ist es zudem möglich, die beschriebenen API-Spezifikationen des Swagger Editors als Clientside oder Serverside Code in über 40 Entwicklungssprachen zu generieren zu lassen. Da auch eine Integration in das Framework Spring unterstützt wird, lässt sich der so generierte Code direkt in die API einpflegen.  
+## Design-Tooling der API:
+Das Design der API wurde mittels des Frameworks Swagger erstellt. Swagger bietet neben seinem Editor für die Erstellung und Pflege einer API auch noch Erweiterungen wie das swagger-codegen oder auch die Swagger UI. Anhand einer yaml-Datei lassen sich Kernelemente, Endpunkte und Spezifikation einer API beschreiben. Mit dieser Beschreibung nach Open-API-Spezifikation ist es möglich über die Swagger UI auch eine interaktive Dokumentation als Webinterface (Standard: [http://127.0.0.1:8080/v0](http://127.0.0.1:8080/v0)) zu generieren.
+Über das `swagger-codegen` ist es zudem möglich, die beschriebenen API-Spezifikationen des Swagger Editors als Clientside oder Serverside Code in über 40 Entwicklungssprachen zu generieren zu lassen. Clientside Code bietet die Unterstützung für Applikationen oder Anwendungen für die Anbindung an die API. Die Serverside Code-Generierung wird verwendet im neue Gerätefunktionen der API-Spezifikation in die conex.io mit einzupflegen.
 
-Sämtliche Geräte-Funktionalitäten werden ausschließlich im Swagger Editor angelegt und mittels swagger-codegen als Java-Objekt generiert.
-Alle Funktionsobjekte (Java-Klassen) der Geräte werden nicht im Projektumfang mitgereicht, sondern müssen über das `swagger-codegen-maven-plugin` mittels `maven-build` generiert werden. Hierbei werden nur Funktionen. die in der yaml-Datei beschrieben werden, berücksichtigt.
+### Erweiterbarkeit der API
+
+API-Funktionalitäten werden ausschließlich im Swagger Editor angelegt und mittels swagger-codegen als Java-Objekt generiert.
+Alle Funktionsobjekte (Java-Klassen) der API werden nicht im Projektumfang mitgereicht, sondern müssen über das `swagger-codegen-maven-plugin` mittels `maven-build` generiert werden. Hierbei werden nur API-Funktionalitäten der API-Spezifikation berücksichtigt.
 
 ### Wie ist eine neue Funktion über den Swagger-Editor und Maven einzupflegen ?
 
@@ -89,6 +91,8 @@ Die Funktion `ColorDimmer` zeigt zu dem auch die Möglichkeiten neuer Werte nach
 Im Beispiel besitzt die Funktion ColorDimmer nun folgende Werte: `saturation` und `hue` als auch `value` und `timestamp`.
 
 ## Codegenerierung der Funktionen
+
+![Übersicht (Spezifikation zu API-Code)](http://i.epvpimg.com/QYoddab.png)
 
 Sobald die oben beschriebenen Spezifikationen in der yaml-Datei eingepflegt wurden, kann mittels dem swagger-codegen das Funktionsobjekt in der benötigten Entwicklungssprache generiert werden.
 Hierfür gibt es zwei Möglichkeiten: Die Generierung mittels der IDE oder über die Kommandozeile.
