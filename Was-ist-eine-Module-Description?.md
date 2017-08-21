@@ -2,7 +2,7 @@ Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereich
 
 # Erklärung
 
-Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description. Folgende können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. 
+Modul Descriptions definieren die Funktionsweise der FHEM-Module. Für jedes einzelne FHEM-Modul existiert eine eigene Modul Description und können ohne Programmierkenntnisse per Texteditor erstellt und/oder angepasst werden. Somit ist die Modulunterstützung nicht Anwendung oder Frontend abhängig, sondern werden von FHEM-Entwicklern im Backend zu Verfügung gestellt. 
 
 Zusätzlich musste wegen verschiedener Wertebereiche bei gleicher Funktionalität ein einheitliches Datenformat definiert werden. Aus diesem Grund wurde eine dynamische Struktur in _JSON_ entwickelt, um die unterschiedlichsten FHEM-Module zu unterstützen. Die Sprache _JSON_ wurde ausgewählt, weil diese für Menschen einfach zu lesen/schreiben ist und bereits in FHEM verwendet wird.
 
