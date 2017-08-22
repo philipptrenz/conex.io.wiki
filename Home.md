@@ -62,15 +62,6 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 [[Json-Schema Validierung für Module Descriptions]]
 
-### Erweiterung der Funktionalität
-
-Zum Stand August 2017 implementiert conex.io drei Functions (Funktionalitäten, auch _Device Function Descriptions_):
-* **OnOff**: An- und Ausschalten von Geräten
-* **Dimmer**: Helligkeitseinstellung für Leuchtmittel
-* **ColorDimmer**: Helligkeits- und Farbeinstellung für Leuchtmittel
-
-Das Systemdesign von conex.io ist dynamisch ausgelegt, sodass weitere Funktionalität, wie für Heizungs- oder Multimedia-Steuerung und ähnliches hinzugefügt werden kann. Im Nachfolgenden wird ein Leitfaden hierfür gegeben.
-
 [[Hinzufügen einer neuen Funktion zur API]]
 
 ## [[Glossar]]
