@@ -17,7 +17,7 @@
 | RESTlike | RESTlike ist eine Bezeichnung für eine REST-Schnittstelle, die nicht zwangsläufig alle Kriterien bzw. Anforderungen einer RESTful-Schnittstelle erfüllt. |
 | Smart Home | Eine Bezeichnung für ein automatisiertes Zuhause durch Integration von steuerbaren Hausautomatisierungsgeräten. |
 | Smart Home Automatization Server (kurz: SmHAS) | Der SmHAS ist das für die zu erstellende Software-Applikation zugrundeliegende Hausautomatisierungssystem. Im vorliegenden Projekt wird FHEM verwendet. |
-| Spring.io | Das Spring Framework ist ein quelloffenes Framework für die Java-Plattform. Ziel des Spring Frameworks ist es, die Entwicklung mit Java zu vereinfachen und gute Programmierpraktiken zu fördern. Spring legt einen breiten Support besonders für die Implementierung einer Webschnittstelle bereit. |
+| Spring | Das Spring Framework ist ein quelloffenes Framework für die Java-Plattform. Ziel des Spring Frameworks ist es, die Entwicklung mit Java zu vereinfachen und gute Programmierpraktiken zu fördern. Spring legt einen breiten Support besonders für die Implementierung einer Webschnittstelle bereit. |
 | URI | Ein Uniform Resource Identifier (Abk. URI, englisch für einheitlicher Bezeichner für Ressourcen) ist ein Identifikator und besteht aus einer Zeichenfolge, die zur Identifizierung einer abstrakten oder physischen Ressource dient. |
 | WebSockets  | WebSockets ist ein Protokoll, das bidirektionale Verbindungen zwischen einem Webserver und einer Webanwendung ermöglicht. WebSockets ist ein Teil des neuen HTML5 Standards. |
 | YAML | YAML ist eine vereinfachte Auszeichnungssprache zur Datenserialisierung, ähnlich wie XML. Mittels YAML lässt sich jede beliebige Datenstruktur nur mit (assoziativen) Listen und Einzelwerten darstellen. |
