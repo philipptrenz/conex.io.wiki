@@ -62,6 +62,6 @@ In diesem Abschnitt wird das grundlegende Wissen zur Verbesserung und Wartung de
 
 [[Json-Schema Validierung für Module Descriptions]]
 
-[[Erweiterung der Funktionalität]]
+[[Erweiterung der API-Funktionalität]]
 
 ## [[Glossar]]
