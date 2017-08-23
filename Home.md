@@ -23,7 +23,7 @@ Durch diese Problematik haben Front-End Entwickler versucht mit Hilfe von Apps u
 
 ### Projektziel
 
-Unsere Motivation ist es, eine größere Vielfalt an Apps und anderen Anwendungen für die Hausautomatisierung zu ermöglichen. Hierfür wird ein systemunabhängiger Kommunikationsstandard entworfen und implementiert. Software-Entwickler sind hierdurch in der Lage Anwendungen zu erstellen, welche in Zukunft nicht auf ein Hausautomatisierungssystem beschränkt sein müssen.
+Unsere Motivation ist es, eine größere Vielfalt an Apps und anderen Anwendungen für die Hausautomatisierung zu ermöglichen. Hierfür wird ein systemunabhängiger Kommunikationsstandard entworfen und implementiert. Software-Entwickler sind hierdurch in der Lage Anwendungen zu erstellen, welche in Zukunft nicht auf ein Hausautomatisierungssystem beschränkt sein müssen. Diese Anwendungen gewährleisten ebenso eine einheitliche Bedienung aller angebundenen Geräte.
 
 
 ## Für Anwender (FHEM-Nutzer)
