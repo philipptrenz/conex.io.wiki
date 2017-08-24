@@ -28,11 +28,11 @@ Nach dem Entwurf des Designs der API wurde dieses mit Hilfe des Werkzeugs _Swagg
 
 Folgende Endpunkte wurden definiert:
 
-* POST /devices
+* POST  /devices
 * PATCH /devices
-* POST /rooms
-* POST /groups
-* POST /functions
+* POST  /rooms
+* POST  /groups
+* POST  /functions
 
 Hierbei wird von der gängigen Methode bei REST-Schnittstellen, jede Ressource über eine eigene URL anzusprechen, abgewichen. Die anzusprechenden „Smart Home“-Geräte werden über ein Filter-Objekt spezifiziert. Dabei ist das Ansprechen einer qualifizierten Liste von Geräten über deren Geräte-IDs ebenso wie die Zuordnung über Raum-, Gruppen- oder Funktions-IDs möglich. So können nicht nur einzelne Geräte, sondern ebenfalls Gruppen von Geräten exakt benannt werden. Das Filter-Objekt wird im Request Body der Anfrage übermittelt. Da das HTTP-Verb _GET_ so spezifiziert ist, dass Parameter ausschließlich in der URL übergeben werden müssen, wird zur Vermeidung von Kompatibilitätsproblemen mit Client-Bibliotheken für GET-Anfragen das HTTP-Verb _POST_ gewählt.
 
