@@ -1,3 +1,5 @@
+![Übersicht](http://epvpimg.com/WJAReab.png)
+
 Zum Stand August 2017 implementiert conex.io drei Functions (Funktionalitäten, auch Device Function Descriptions):
 
 * OnOff: An- und Ausschalten von Geräten
