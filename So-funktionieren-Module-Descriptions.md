@@ -1,3 +1,5 @@
+![Übersicht](http://epvpimg.com/RLJmcab.png)
+
 # Module Description Workflow
 
 Der Module Description Workflow dient zur Prozessdarstellung, wie Informationen aus FHEM ausgelesen werden und Mittels der Module Descriptions in das conex.io System übertragen werden. Hierfür werden folgende Schritte durchlaufen, um die Geräte innerhalb FHEM in unserem System Anhand ihrer Funktionen zu abstrahieren:
