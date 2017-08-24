@@ -8,6 +8,8 @@ Da das Systemdesign FHEM-unabhängig für Hausautomatisierungsserver entworfen w
 
 # API-Layer
 
+![Übersicht](http://epvpimg.com/WJAReab.png)
+
 Funktion des API-Layers:
 
 * Webschnittstelle zur Kommunikation mit Anwendungen
