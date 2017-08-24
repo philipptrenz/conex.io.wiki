@@ -49,6 +49,8 @@ Mit Swagger UI wird eine interaktive Dokumentation der REST-Schnittstelle erzeug
 
 # Mapping-Layer
 
+![Übersicht](http://epvpimg.com/vzWgfab.png)
+
 Funktion des Mapping-Layers:
 
 * Führt Anfragen des API-Layer aus
