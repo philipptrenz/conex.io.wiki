@@ -10,11 +10,11 @@ Die API erfüllt die Prinzipien der Zustandslosigkeit und des Transfers mittels 
 
 **Folgende Endpunkte wurden definiert:**
 ```
-POST /devices
+POST  /devices
 PATCH /devices
-POST /rooms
-POST /groups 
-POST /functions
+POST  /rooms
+POST  /groups 
+POST  /functions
 ```
 
 Die Endpunkte sind über die über die URI des Servers inklusive des Suffix des jeweiligen Endpunktes erreichbar (z.B. http://127.0.0.1/devices).
