@@ -1,3 +1,5 @@
+![Übersicht](http://epvpimg.com/BVNldab.png)
+
 Anhand der API-Spezifikationen lässt sich Clientside Code in über 40 Entwicklungssprachen generieren. Der Prozess einer Clientside Code-Generierung setzt sich aus folgenden Arbeitsschritten zusammen:
 * Erstellen bzw. Öffnen der API-Spezifikation im Swagger Editor
 * Auswahl von Clientside Code
