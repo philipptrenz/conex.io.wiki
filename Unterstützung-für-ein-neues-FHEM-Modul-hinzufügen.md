@@ -1,3 +1,5 @@
+http://epvpimg.com/vuVveab
+
 # Beispiel FS20 --> HomeMatic
 
 Zur Erstellung einer neuen Module Description wird am besten eine bereits existierende Beschreibung verwendet und die notwendigen Änderungen vornehmen. In diesem Beispiel wird eine neue Modul Description für ein eQ-3 HomeMatic Gerät erstellt mit der Funktionalität OnOff.
