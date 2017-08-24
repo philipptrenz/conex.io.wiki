@@ -1,3 +1,5 @@
+![Übersicht](http://epvpimg.com/RLJmcab.png)
+
 Die FHEM Module Descriptions beschreiben die herstellerspezifischen Wertebereiche der FHEM-Module und deren Verknüpfung mit den Funktionalitäten der conex.io API.
 
 # Erklärung
