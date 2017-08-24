@@ -1,4 +1,4 @@
-![Übersicht](http://epvpimg.com/RLJmcab.png)
+![Übersicht](http://epvpimg.com/vJA4cab.png)
 
 # Module Description Workflow
 
