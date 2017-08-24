@@ -1,3 +1,5 @@
+![Übersicht](http://epvpimg.com/ucU6eab.png)
+
 Mittels dem Framework Swagger lässt sich eine interaktive Dokumentation der API als Webinterface generieren. Neben der genannten Dokumentation, sind über die Swagger UI auch Testfälle für die einzelnen Endpunkte der Schnittstelle möglich. Die Spezifikationen der API, als auch die Endpunkte sind hier einsehbar.
 
 ![](http://i.epvpimg.com/D94jcab.png)
