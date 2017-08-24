@@ -1,4 +1,4 @@
-![Übersicht](http://epvpimg.com/grwXcab.png)
+![Übersicht](http://epvpimg.com/u5FHfab.png)
 
 Zum Stand August 2017 implementiert conex.io drei Functions (Funktionalitäten, auch Device Function Descriptions):
 
