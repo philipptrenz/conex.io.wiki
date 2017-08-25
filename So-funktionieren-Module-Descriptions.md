@@ -15,6 +15,8 @@ Das folgende Beispiel beschreibt die Interpreation eines FS20-Gerät aus FHEM:
 
 ![Beispiel FS20-Gerät-->conex.io-Gerät](http://epvpimg.com/K9Akcab.png)
 
+![Beispiel FS20-Gerät-->conex.io-Gerät](http://epvpimg.com/zSUHbab.png)
+
 ## Aufbau
 
 Die Struktur der Modul Descriptions wird durch das von uns erstellte Schema beschrieben. Ziel war es alle FHEM-Module mit ihren verschiedenen Eigenschaften zu vereinen. Dies geschieht durch unsere vordefinierte Struktur, die durch ihre festen Bereiche und dynamischen Knoten geprägt wird. Somit können neue Funktionen und neue Module leicht erstellt und hinzugefügt werden. Die Modul Descriptions werden in folgende Bereiche aufgeteilt:
