@@ -11,7 +11,7 @@ Der Module Description Workflow dient zur Prozessdarstellung, wie Informationen 
 
 ## Beispiel
 
-Das folgende Beispiel beschreibt die Interpreation eines FS20-Gerät aus FHEM:
+Das folgende Beispiel beschreibt die Interpretation eines FS20-Gerät aus FHEM:
 
 ![Beispiel FS20-Gerät-->conex.io-Gerät](http://epvpimg.com/wRuSeab.png)
 
