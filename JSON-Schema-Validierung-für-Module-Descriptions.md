@@ -8,14 +8,14 @@ JSON Schema wird verwendet zur Validierung der Struktur und deren Inhalte. Es ha
 
 ## Verwendungszweck
 
-Aktuell wird JSON Schema zur Überprüfung der Modul Descriptions verwendet nach der Erstellung einer neuen Datei, um mögliche Fehler festzustellen in der Formatierung und/oder dem Format.
+Aktuell wird JSON Schema zur Überprüfung der Modul Descriptions verwendet nach der Erstellung einer neuen Datei, um mögliche Fehler festzustellen in der Formatierung und/oder dem Format. Aktuell verwenden wir einen webbasierten JSON Schema Validator([http://www.jsonschemavalidator.net/](Link))
 
 Validierung:
 ![Validierung](http://epvpimg.com/2lpMdab.png)
 
 ## Ausblick
 
-In Zukunft ist ein Editor angedacht, der basierend auf der JSON Schema Datei, mit dem man neue Module Descriptions leichter erstellen kann. Im Moment kann man dies bereits über einen bestehenden Web-Editor tun und müsste nur noch eine lokales Werkzeug entwickelt werden. Zusätzlich wurde bereits eine überarbeitete Struktur der Module Descriptions erarbeitet, welche die set & get innerhalb eines Knotens abspeichert für eine Funktion und nur noch in der conex.io API eingepflegt werden müsste.
+In Zukunft ist ein Editor angedacht, der basierend auf der JSON Schema Datei, mit dem man neue Module Descriptions leichter erstellen kann. Im Moment kann man dies bereits über einen bestehenden Web-Editor([Link](http://jeremydorn.com/json-editor/)) tun und müsste nur noch eine lokales Werkzeug entwickelt werden. Zusätzlich wurde bereits eine überarbeitete Struktur der Module Descriptions erarbeitet, welche die set & get innerhalb eines Knotens abspeichert für eine Funktion und nur noch in der conex.io API eingepflegt werden müsste.
 
 ### Web-Editor:
 ![Editor](http://epvpimg.com/HBpLcab.png)
