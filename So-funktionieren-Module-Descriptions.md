@@ -17,7 +17,7 @@ Das folgende Beispiel beschreibt die Interpretation eines FS20-Gerät aus FHEM:
 
 ## Aufbau
 
-Die Struktur der Modul Descriptions wird durch das von uns erstellte Schema beschrieben. Ziel war es alle FHEM-Module mit ihren verschiedenen Eigenschaften zu vereinen. Dies geschieht durch unsere vordefinierte Struktur, die durch ihre festen Bereiche und dynamischen Knoten geprägt wird. Somit können neue Funktionen und neue Module leicht erstellt und hinzugefügt werden.
+Die Struktur der Module Descriptions wird durch das von uns erstellte Schema beschrieben. Ziel war es alle FHEM-Module mit ihren verschiedenen Eigenschaften zu vereinen. Dies geschieht durch unsere vordefinierte Struktur, die durch ihre festen Bereiche und dynamischen Knoten geprägt wird. Somit können neue Funktionen und neue Module leicht erstellt und hinzugefügt werden.
 
 ![Module Description Aufbau](http://epvpimg.com/aWjAgab.png)
 
