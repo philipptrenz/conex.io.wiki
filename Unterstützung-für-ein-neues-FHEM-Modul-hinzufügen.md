@@ -127,7 +127,7 @@ Die FS20 Module Description dient als Vorlage zu Erstellung einer neuen Module D
 }
 ````
 
-## Prozess
+## Bearbeitungsprozess
 
 Jeden einzelnen Knoten überprüfen und bei Unterschieden in der Module Description ändern. Dies führt zur Änderungen von folgenden Knoten:
 
@@ -138,7 +138,7 @@ Jeden einzelnen Knoten überprüfen und bei Unterschieden in der Module Descript
 * functions/get/requirements/attributes
 * functions/get/properties/cases/regex
 
-Datei unter _filename_ abspeichern und zu den bereits bestehenden Module-Descriptions hinzufügen. Nun kann die Funktionalität OnOff mit eQ-3 HomeMatic Gerät genutzt werden.
+Die neue Datei unter _filename_ abspeichern und zu den bereits bestehenden Module-Descriptions hinzufügen. Nun kann die Funktionalität OnOff mit eQ-3 HomeMatic Gerät von der API genutzt werden.
 
 ## Neue cul_hm Module Description
 
