@@ -15,7 +15,7 @@ Das folgende Beispiel beschreibt die Interpreation eines FS20-Gerät aus FHEM:
 
 ![Beispiel FS20-Gerät-->conex.io-Gerät](http://epvpimg.com/K9Akcab.png)
 
-![Beispiel FS20-Gerät-->conex.io-Gerät](http://epvpimg.com/1ieOdab.png)
+![Beispiel FS20-Gerät-->conex.io-Gerät](http://epvpimg.com/naS4aab.png)
 
 ## Aufbau
 
