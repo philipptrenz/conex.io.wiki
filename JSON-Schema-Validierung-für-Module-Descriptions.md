@@ -15,8 +15,11 @@ Validierung:
 
 ## Ausblick
 
-In Zukunft ist ein Editor geplant basierend auf der JSON Schema Datei, welcher bei der Erstellung einer neuen Modul Description verwendet wird.
+In Zukunft ist ein Editor angedacht, der basierend auf der JSON Schema Datei, mit dem man neue Module Descriptions leichter erstellen kann. Im Moment kann man dies bereits über einen bestehenden Web-Editor tun und müsste nur noch eine lokales Werkzeug entwickelt werden. Zusätzlich wurde bereits eine überarbeitete Struktur der Module Descriptions erarbeitet, welche die set & get innerhalb eines Knotens abspeichert für eine Funktion und nur noch in der conex.io API eingepflegt werden müsste.
 
-Editor:
+### Web-Editor:
 ![Editor](http://epvpimg.com/HBpLcab.png)
+
+### Neue Struktur
+![Neue_Struktur](http://epvpimg.com/wUEIcab.png)
 
