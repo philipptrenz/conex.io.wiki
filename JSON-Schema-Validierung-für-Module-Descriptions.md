@@ -19,6 +19,6 @@ In Zukunft ist ein Editor angedacht, der basierend auf der JSON Schema Datei, mi
 ### Web-Editor:
 ![Editor](http://epvpimg.com/HBpLcab.png)
 
-### Neue Struktur
+### Neue Struktur:
 ![Neue_Struktur](http://epvpimg.com/wUEIcab.png)
 
