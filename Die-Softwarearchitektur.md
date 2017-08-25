@@ -62,7 +62,7 @@ Da es keine einheitliche Abbildung von „Smart Home“-Geräten in Hausautomati
 Der verwendete Mechanismus liest alle Gerätedaten mit dem FHEM-Befehl _jsonlist2_ aus dem Server aus. Die enthaltenen Daten werden anhand der so genannten _Module Descriptions_ interpretiert, da FHEM selbst keine einheitliche Form für Geräteabbildungen enthält und diese sich je nach Anbindungsmodul in FHEM unterscheiden.
 Die Module Descriptions sind für jedes FHEM-Modul definierte JSON-Dateien, welche Interpretationsvorschriften für die von FHEM gelieferten Werte enthalten.
 
-![Beispiel FS20-Gerät zu conex.io-Gerät](http://epvpimg.com/K9Akcab.png)
+![Beispiel FS20-Gerät-->conex.io-Gerät](http://epvpimg.com/wRuSeab.png)
 
 Somit können die Werte geparst und in den conex.io-eigenen Wertebereich konvertiert werden. Dabei  findet eine Zuordnung zu den in YAML definierten Device Function Descriptions statt.
 
