@@ -27,7 +27,7 @@ jsonlist 2 Ausgabe eines cul_hm-Geräts:
 },
 ````
 
-FS20 Module Description
+Die FS20 Module Description dient als Vorlage zu Erstellung einer neuen Module Description.
 ````json
 {
 	"information": {
