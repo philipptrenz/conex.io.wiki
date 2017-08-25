@@ -8,7 +8,7 @@ JSON Schema wird verwendet zur Validierung der Struktur und deren Inhalte. Es ha
 
 ## Verwendungszweck
 
-Aktuell wird JSON Schema zur Überprüfung der Modul Descriptions verwendet nach der Erstellung einer neuen Datei, um mögliche Fehler festzustellen in der Formatierung und/oder dem Format. Hierfür verwenden wir einen webbasierten JSON Schema Validator ([http://www.jsonschemavalidator.net/](Link)) zur Überprüfung der Module Descriptions.
+Aktuell wird JSON Schema zur Überprüfung der Modul Descriptions verwendet nach der Erstellung einer neuen Datei, um mögliche Fehler festzustellen in der Formatierung und/oder dem Format. Hierfür verwenden wir einen webbasierten JSON Schema Validator ([Link](http://www.jsonschemavalidator.net/)) zur Überprüfung der Module Descriptions.
 
 ![Validierung](http://epvpimg.com/2lpMdab.png)
 
