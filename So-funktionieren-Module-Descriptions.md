@@ -26,7 +26,7 @@ Die Struktur der Modul Descriptions wird durch das von uns erstellte Schema besc
 * groups
 * functions
 
-![Module Description Aufbau](http://epvpimg.com/xax8eab.png)
+![Module Description Aufbau](http://epvpimg.com/aWjAgab.png)
 
 
 ### information
