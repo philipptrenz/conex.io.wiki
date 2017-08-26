@@ -40,4 +40,4 @@ Jeden einzelnen Knoten überprüfen und bei Unterschieden in der Module Descript
 * functions/get/requirements/attributes
 * functions/get/properties/cases/regex
 
-Der Dateiname muss der FHEM-Modulbezeichnung in Kleinbuchstaben mit der Endung `.json` enstsprechen und zu den bereits bestehenden Module-Descriptions unter folgendem Pfad `src/main/resources/fhem/descriptions/` hinzugefügt werden. Nach Neustart von conex.io stehen die Geräte des neuen FHEM-Moduls an der API zur Verfügung.
+Der Dateiname muss der FHEM-Modulbezeichnung in Kleinbuchstaben mit der Endung `.json` enstsprechen und zu den bereits bestehenden Module Descriptions unter folgendem Pfad `src/main/resources/fhem/descriptions/` hinzugefügt werden. Nach Neustart von conex.io stehen die Geräte des neuen FHEM-Moduls an der API zur Verfügung.
