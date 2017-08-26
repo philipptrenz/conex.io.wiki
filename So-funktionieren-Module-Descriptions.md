@@ -246,7 +246,7 @@ Bei diesem Modus wird anhand einer zugewiesen Funktion ein conex.io-Gerät verä
 ...
 ````
 
-Bei diesem Beispiel muss für einen erfolgreichen Befehl die Werte aus dem _command_type_-, _value_name_- und _paramenter_-Knoten ausgelesen werden. Der zusammengebaute Befehl sieht wie folgt aus:
+Bei diesem Beispiel muss für einen erfolgreichen Befehl die Werte aus dem _command_type_-, _value_name_- und _parameter_-Knoten ausgelesen werden. Der zusammengebaute Befehl sieht wie folgt aus:
 
 ```
 set FS20_Lampe on
