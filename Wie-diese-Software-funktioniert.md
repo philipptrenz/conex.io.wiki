@@ -1,4 +1,4 @@
-![Übersicht](http://epvpimg.com/ctkUdab.png)
+![Übersicht](http://epvpimg.com/Gg92aab.png)
 
 # API-Layer
 Der API-Layer ist eine Webschnittstelle zur Kommunikation mit Anwendungen (wie z.B. FrontEnds, Sprachassistenten oder Apps), nimmt Befehle zur Statusänderung für Geräte entgegen und liefert Werte des Hausautomatisierungsservers an eine anfragende Applikation.
