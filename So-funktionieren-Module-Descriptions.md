@@ -68,7 +68,7 @@ Die Requirement Modes ermöglichen die Selektierung, ob ein FHEM-Gerät eine ent
 
 #### contains_all
 
-Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten **alle **im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält. Dabei wird der Inhalt des Knotens als Liste von Strings interpretiert, welche als Trennzeichen die unter "delimiters" definierten Zeichen verwenden. 
+Bei diesem Modus wird die conex.io-Funktion dem FHEM-Gerät zugeordnet, wenn der mit "key_path" festgelegte Knoten **alle**im Geräte-Objekt der jsonlist2-Befehlsausgabe die unter "attributes" definierten Strings enthält. Dabei wird der Inhalt des Knotens als Liste von Strings interpretiert, welche als Trennzeichen die unter "delimiters" definierten Zeichen verwenden. 
 
 
 ````json
