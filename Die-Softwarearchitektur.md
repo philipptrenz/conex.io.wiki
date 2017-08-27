@@ -8,7 +8,7 @@ Da das Systemdesign FHEM-unabhängig für Hausautomatisierungsserver entworfen w
 
 # API-Layer
 
-![Übersicht](http://epvpimg.com/WJAReab.png)
+![Übersicht](http://epvpimg.com/XQkkeab.png)
 
 Funktion des API-Layers:
 
@@ -49,7 +49,7 @@ Mit Swagger UI wird eine interaktive Dokumentation der REST-Schnittstelle erzeug
 
 # Mapping-Layer
 
-![Übersicht](http://epvpimg.com/vzWgfab.png)
+![Übersicht](http://epvpimg.com/1Y3tdab.png)
 
 Funktion des Mapping-Layers:
 
