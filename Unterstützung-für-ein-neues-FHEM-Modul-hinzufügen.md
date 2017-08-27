@@ -1,4 +1,4 @@
-![Übersicht](http://epvpimg.com/vuVveab.png)
+![Übersicht](http://epvpimg.com/Xrmogab.png)
 
 # Erstellung einer neuen HomeMatic-Modulbeschreibung aus einer bereits bestehenden FS20-Modulbeschreibung
 
