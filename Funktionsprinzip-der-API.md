@@ -71,7 +71,7 @@ Für den Endpunkt `PATCH /devices`, also eine Anfrage zur Statusänderung an Ger
 
 ## Design-Tooling der API:
 
-![Übersicht](http://epvpimg.com/ySs2aab.png)
+![Übersicht](http://epvpimg.com/Nnwwdab.png)
 
 Das Design der API wurde mittels des Frameworks Swagger erstellt. Swagger bietet neben seinem Editor für die Erstellung und Pflege einer API auch noch Erweiterungen wie das swagger-codegen oder auch die Swagger UI. Anhand einer yaml-Datei lassen sich Kernelemente, Endpunkte und Spezifikation einer API beschreiben. Mit dieser Beschreibung nach Open-API-Spezifikation ist es möglich über die Swagger UI auch eine interaktive Dokumentation als Webinterface (Standard: [http://127.0.0.1:8080/v0](http://127.0.0.1:8080/v0)) zu generieren.
 Über das `swagger-codegen` ist es zudem möglich, die beschriebenen API-Spezifikationen des Swagger Editors als Clientside oder Serverside Code in über 40 Entwicklungssprachen zu generieren zu lassen. Clientside Code bietet die Unterstützung für Applikationen oder Anwendungen für die Anbindung an die API. Die Serverside Code-Generierung wird verwendet im neue Gerätefunktionen der API-Spezifikation in die conex.io mit einzupflegen.
