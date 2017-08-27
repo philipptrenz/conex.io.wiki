@@ -40,8 +40,6 @@ Hierbei wird von der gängigen Methode bei REST-Schnittstellen, jede Ressource �
 
 Neben den API-Endpunkten werden mit dem Swagger Editor ebenfalls die gültigen JSON-Objekte zur Kommunikation mit der Schnittstelle und zur Rückgabe von Daten in der Beschreibungssprache YAML definiert. Im Besonderen werden die so genannten _Device Function Descriptions_ (engl. Gerätefunktionsbeschreibungen) festgelegt. Für diese werden mit dem Werkzeug _Swagger Codegen_ beim Kompilieren des Projekts aus der YAML-Beschreibung Java-Klassen-Dateien erzeugt.
 
-**TODO: Grafik wo was liegt**
-
 „Smart Home“-Geräte definieren sich neben einer Geräte-ID und der Zuordnung zu Räumen und Gruppen über die Funktionalität. Die in YAML definierten Device Function Desciptions beschreiben allgemein Funktionsteile, welche Geräte unterstützen können. So ist zum Beispiel die Funktion des Ein- und Ausschaltens, die Wahl eines Dimm-Wertes  oder eine Farbauswahl jeweils eine definierte Funktion. Durch die Zuordnung der standardisierten Funktionen zu einem Gerät ergibt sich dessen Funktionsvielfalt. Kann zum Beispiel eine Lampe sowohl ein- und ausgeschalten wie auch gedimmt werden, werden ihr vom nachfolgend erläuterten Mapping-Layer die beiden Funktionen zugeordnet. So können Geräte mit ähnlichen Funktionalitäten verschiedener Hersteller oder Hausautomatisierungssysteme auf gleiche Weise über den API-Layer angesprochen werden.
 
 Mit Swagger UI wird eine interaktive Dokumentation der REST-Schnittstelle erzeugt. Über diese Webanwendung können direkt Anfragen, zum Beispiel für Adhoc-Tests, an die Schnittstelle gerichtet werden.
