@@ -29,7 +29,7 @@ Der Endpunkt `PATCH /devices` benötigt das Patcher-Objekt (siehe Kapitel Filter
 
 ## Filter-Objekt:
 
-![Übersicht](http://epvpimg.com/ucU6eab.png)
+![Übersicht](http://epvpimg.com/pDt8fab.png)
 
 Das Ansprechen der Endpunkte über Verzeichnis-strukturierte URIs wurde nicht verwendet. Die Alternative bietet ein dynamisches Request-Filtering. So wird bei einer Anfrage das so genannte Filter-Objekt mit den Parametern der Geräte-Ids ebenso wie die Zuordnung über Raum-, Gruppen- und Funktions-Ids übergeben. Das Filter-Objekt lässt sich so jeweils durch die Parameter dynamisch erweitern.
 Die Parameter `device_ids`, `room_ids`, `group_ids` und `function_ids` sind dabei jedoch nicht immer erforderlich. Somit müssen bei einer Anfrage nicht immer alle Parameter im Filter-Objekt, welches im Request Body übermittelt wird, angegeben werden. Das Filter-Objekt ist jedoch in jedem Fall notwendig.
