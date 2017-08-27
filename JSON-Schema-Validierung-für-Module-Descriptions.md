@@ -1,4 +1,4 @@
-![Übersicht](http://epvpimg.com/ek57cab.png)
+![Übersicht](http://epvpimg.com/ciymgab.png)
 
 Es wurde eine JSON-Syntax zur Verarbeitung der Information in den Modul Descriptions entwickelt, welche zur Überprüfung der Informationen auf Richtigkeit und das Vermeiden von Fehlereingaben ausgelegt ist.
 
